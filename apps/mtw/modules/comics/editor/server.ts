@@ -12,11 +12,11 @@ import { forwardToSite } from './proxy';
 import { OpError, ShapeError, applyOps, generatedHeaderWarning, sha256, storyModel } from './storyFile';
 
 const CONFIG_PATH = 'wiki/operations/editor.json';
-export const DEFAULT_SITE = 'http://127.0.0.1:8787';
+export const DEFAULT_SITE = 'http://127.0.0.1:8900';
 const STORY_DIR = 'site/src/data/comic-stories';
 
 export interface EditorConfig { siteBaseUrl: string; siteStartCommand: string | null }
-export const PREVIEW_TITLE = 'Website preview';
+export const PREVIEW_TITLE = 'Comic preview';
 
 export interface IssueRef { id: string; slug: string; file: string }
 

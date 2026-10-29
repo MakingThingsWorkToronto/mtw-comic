@@ -23,8 +23,8 @@
 //   Opening context: a first narrated place establishes where/when, or the retained sceneSetup caption does so;
 //   explicit sceneSetup keeps its bottom-right geometry and separate budget. Cold-reader review still checks meaning.
 // Usage: node scripts/comic-story-check.mjs --story src/data/comic-stories/home.ts [--map <beat map or profile json>]
-//        node scripts/comic-story-check.mjs --url http://127.0.0.1:8789/home-b/ [--map ...]
-//        node scripts/comic-story-check.mjs --registry [--url http://127.0.0.1:8789/]
+//        node scripts/comic-story-check.mjs --url http://127.0.0.1:8900/home-b/ [--map ...]
+//        node scripts/comic-story-check.mjs --registry [--url http://127.0.0.1:8900/]
 // --require-art promotes missing/empty scene, panel, NEXT and registry-cover assets to ERROR for delivery.
 // Exit code 1 on any ERROR; WARN lines are judgement calls to look at.
 import { readFileSync, existsSync } from 'node:fs';

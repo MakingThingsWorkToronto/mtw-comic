@@ -1,0 +1,108 @@
+{
+  "schema": "comic-build/1",
+  "slug": "agentic-systems",
+  "buildId": "20261015",
+  "createdAt": null,
+  "storyPath": "site/src/data/comic-stories/agentic.ts",
+  "storySha256": "59e22d7231b28199294dcf9066d8194507bbb624da1c58aea462de39d8704c9e",
+  "stage": "story",
+  "story": {
+    "status": "awaiting-approval",
+    "coldRead": {
+      "ok": true,
+      "confusions": [
+        "Scale of the deletion (212 duplicates vs zero records)",
+        "Timeline of the account (New account vs July admin)",
+        "Repo skills captioned before Claude writes them",
+        "How Matt is on the after-hours list",
+        "Screen read-outs lettered as narrator balloons",
+        "count/agentic-crew-board Joan line needs alt",
+        "Allergic to slides joke unconnected"
+      ]
+    },
+    "approved": null
+  },
+  "scenes": {},
+  "notes": [],
+  "preflight": {
+    "schema": "comic-preflight/1",
+    "slug": "agentic-systems",
+    "build": "20261015",
+    "origin": "http://127.0.0.1:8787",
+    "ok": true,
+    "checks": [
+      {
+        "name": "codex",
+        "ok": true,
+        "required": true,
+        "detail": "codex-cli 0.162.1"
+      },
+      {
+        "name": "python PIL+numpy",
+        "ok": true,
+        "required": true,
+        "detail": "ok"
+      },
+      {
+        "name": "site/node_modules/sharp",
+        "ok": true,
+        "required": true,
+        "detail": "present"
+      },
+      {
+        "name": "site/node_modules/playwright",
+        "ok": true,
+        "required": true,
+        "detail": "present"
+      },
+      {
+        "name": "story file loads",
+        "ok": true,
+        "required": true,
+        "detail": "site/src/data/comic-stories/agentic.ts id=agentic scenes=10"
+      },
+      {
+        "name": "slug in registry",
+        "ok": true,
+        "required": true,
+        "detail": "slug 'agentic-systems' in index.ts"
+      },
+      {
+        "name": "free disk >= 1 GB",
+        "ok": true,
+        "required": true,
+        "detail": "3.6 GB free"
+      },
+      {
+        "name": "transport dir + ledger",
+        "ok": true,
+        "required": true,
+        "detail": ".codex/worktrees/comic-build-agentic-systems-20261015"
+      },
+      {
+        "name": "reader page",
+        "ok": true,
+        "required": false,
+        "detail": "200"
+      },
+      {
+        "name": "Studio 8788",
+        "ok": true,
+        "required": false,
+        "detail": "200"
+      },
+      {
+        "name": "git clean (story + art)",
+        "ok": false,
+        "required": false,
+        "detail": "dirty:  M site/src/data/comic-stories/agentic.ts"
+      },
+      {
+        "name": "STATUS ownership",
+        "ok": false,
+        "required": false,
+        "detail": "another session may own this issue: - **CLAUDE HOME ZERO-BUG PASS ACTIVE (Matt, 2026-10-15: \"complete /home/ comic fully tested 0 bugs\"):** Claude owns `site/src/data/comic-stories/home.ts` and `site/public/comic/home/**` (plus Home-onl"
+      }
+    ]
+  }
+}

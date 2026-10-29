@@ -20,3 +20,19 @@ test('comic workspace excludes unrelated consulting pages and Studio modules',()
   for(const module of ['journal','storage','schedules','spend'])assert.equal(fs.existsSync(path.join(root,'apps/mtw/modules',module)),false,module);
   for(const page of ['contact','journal','agentic-systems','traditional-systems','data-migrations','experiments'])assert.equal(fs.existsSync(path.join(site,'src/pages',page)),false,page);
 });
+test('an unfinished issue cannot borrow the older cover or start its player',()=>{
+  const out=path.join(site,'dist');
+  for(const shelf of ['index.html','comics/index.html']){
+    const html=fs.readFileSync(path.join(out,shelf),'utf8');
+    for(const match of html.matchAll(/<a\b([^>]*class="cover"[^>]*)>([\s\S]*?)<\/a>/g)){
+      if(!/data-ready="false"/.test(match[1]))continue;
+      assert.doesNotMatch(match[2],/<img\b/,'Draft covers must not imply older artwork belongs to the recovered script.');
+      assert.match(match[2],/Artwork pending/i);
+      const href=match[1].match(/href="([^"]+)"/)[1];
+      const reader=fs.readFileSync(path.join(out,href,'index.html'),'utf8');
+      assert.match(reader,/Artwork pending/i);
+      assert.doesNotMatch(reader,/<script[^>]*id="comic-story"/);
+      assert.doesNotMatch(reader,/src="\/scripts\/comic-story(?:\.js|-[^"]+\.js)"/);
+    }
+  }
+});

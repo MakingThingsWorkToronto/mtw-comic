@@ -79,7 +79,7 @@ export function useReaderAvailable(): boolean | null {
 export function PreviewDown() {
   return (
     <p class="rs-down" role="status">
-      The comic preview (the site on 127.0.0.1:8787) is not running, so this is Studio's rough stand-in: no motion, no
+      The comic preview on 127.0.0.1:8900 is not running, so this is Studio's rough stand-in: no motion, no
       sound, approximate balloons. It switches to the real comic by itself when the preview is back (<code>npm run all</code>).
     </p>
   );

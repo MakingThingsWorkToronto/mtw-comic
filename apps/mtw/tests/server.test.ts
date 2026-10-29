@@ -20,6 +20,11 @@ const base = () => `http://127.0.0.1:${app.port}`;
 const json = async <T>(url: string, init?: RequestInit): Promise<T> => (await fetch(`${base()}${url}`, init)).json() as Promise<T>;
 
 describe('server', () => {
+  it('identifies this repository before another launcher may reuse its port', async () => {
+    const health = await json<{ ok: boolean; project: { id: string; repoRoot: string } }>('/api/health');
+    expect(health).toMatchObject({ ok: true, project: { id: 'mtw-comic-workspace', repoRoot } });
+  });
+
   it('serves /api/modules and the operations list', async () => {
     const modules = await json<{ id: string; nav: { label: string } }[]>('/api/modules');
     expect(modules.map((m) => m.id)).toContain('operations');

@@ -15,7 +15,7 @@ import { navigationArt, navigationPositions } from './navigation-art';
 
 export const comicIssues: ComicIssue[] = [
   { slug: 'home', ready: true, hook: 'A quote went out at eleven at night. Nobody checked it.', story: homeComic, bPage: '/home-b/', aPage: 'https://www.makingthings.work/', cover: 'home-tower-night', villain: 'snowball' },
-  { slug: 'agentic-systems', ready: true, hook: 'An agent had the keys to production, and nobody had told it why.', story: agenticComic, bPage: '/agentic-systems-b/', aPage: 'https://www.makingthings.work/agentic-systems/', cover: 'agentic-floor19', villain: 'amnesia' },
+  { slug: 'agentic-systems', ready: false, pendingLabel: 'Script recovered. Artwork pending.', hook: 'An agent had the keys to production, and nobody had told it why.', story: agenticComic, bPage: '/agentic-systems-b/', aPage: 'https://www.makingthings.work/agentic-systems/', cover: 'agentic-floor19', villain: 'amnesia' },
   { slug: 'traditional-systems', ready: true, hook: 'Anyone could open the files. Nobody had looked.', story: traditionalComic, bPage: '/traditional-systems-b/', aPage: 'https://www.makingthings.work/traditional-systems/', cover: 'trad-dana-desk', villain: 'shadow' },
   { slug: 'data-migrations', ready: true, hook: 'A thirty-year-old system, and nobody left who remembers it.', story: dataMigrationsComic, bPage: '/data-migrations-b/', aPage: 'https://www.makingthings.work/data-migrations/', cover: 'dm-records-room', villain: 'snowball' },
 ].sort((a, b) => a.story.issue - b.story.issue);

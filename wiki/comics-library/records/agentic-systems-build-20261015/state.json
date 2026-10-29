@@ -1,0 +1,62 @@
+{
+  "schema": "comic-build/1",
+  "slug": "agentic-systems",
+  "buildId": "20261015",
+  "createdAt": null,
+  "storyPath": "site/src/data/comic-stories/agentic.ts",
+  "storySha256": "59e22d7231b28199294dcf9066d8194507bbb624da1c58aea462de39d8704c9e",
+  "stage": "story",
+  "story": {
+    "status": "awaiting-approval",
+    "coldRead": null,
+    "approved": null,
+    "reviewPath": "wiki/comics-library/records/agentic-systems-build-20261015/story-review.md",
+    "reviewSha256": "857ceb06db3a69b395b3d2dc60bc2fb7d2ad8ebc8a03216d728f0ef3788a7843"
+  },
+  "scenes": {},
+  "notes": [
+    {
+      "at": "2026-10-29",
+      "text": "Recovered the exact latest third-rewrite script and its pending build state in this independent repository. Historical checks are preserved under history/ and are not current passes. No current art, cold-read pass, human approval or completed scene is asserted."
+    }
+  ],
+  "recovery": {
+    "date": "2026-10-29",
+    "sourceRevision": "4b85fb0b053f33906bdb41612999c03aef24bbf0",
+    "sourceGitBlob": "e8887554f7446623f9d23c9f81ef01c4d454a776",
+    "preservedDraftSemanticallyIdentical": true,
+    "historicalFiles": {
+      "state.json": {
+        "path": "wiki/comics-library/records/agentic-systems-build-20261015/history/state.json",
+        "sha256": "3204048767dc7abd6a72f14533fe4b1e71f520dc20e1e9b35dca9b7f58d1ee5f"
+      },
+      "story-review.md": {
+        "path": "wiki/comics-library/records/agentic-systems-build-20261015/history/story-review.md",
+        "sha256": "9b70e087a930a8bc7c53d17c2fdb72c25180ff62172cbf54d8bc93f7b1ae78dd"
+      },
+      "gates/five-planned.json": {
+        "path": "wiki/comics-library/records/agentic-systems-build-20261015/history/gates/five-planned.json",
+        "sha256": "2e225710e304b1b094bca2df2546e98b9807fb523296e69bd939196adbbe1fbf"
+      }
+    },
+    "nextWorkflow": "agentic-systems-resume-20261015",
+    "nextStep": "Review the recovered exact words at the approve-story gate. Approval remains null.",
+    "studioRunRestored": false,
+    "counts": {
+      "scenes": 10,
+      "panels": 70,
+      "balloons": 104,
+      "plannedPhoneSheets": 20,
+      "sceneArtBindings": 0,
+      "sceneLayers": 0,
+      "panelViews": 0,
+      "speakerAnchors": 0,
+      "savedSpeechBindings": 0
+    },
+    "connections": {
+      "previewOrigin": "http://127.0.0.1:8900",
+      "studioOrigin": "http://127.0.0.1:8901",
+      "resumeWorkflowUrl": "http://127.0.0.1:8901/m/workflows/agentic-systems-resume-20261015"
+    }
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "scene": "five",
+  "stage": "planned",
+  "ok": true,
+  "at": null,
+  "steps": [
+    {
+      "name": "story-check",
+      "ok": true,
+      "command": "node scripts/comic-story-check.mjs --story src/data/comic-stories/agentic.ts",
+      "exitCode": 0,
+      "summary": "WARN  scene five panel 1: art not found (/comic/agentic/agentic-floor19.svg)\nWARN  scene five panel 2: art not found (/comic/agentic/agentic-paper-tick.svg)\nWARN  scene five panel 3: art not found (/comic/agentic/agentic-new-account.svg)\nWARN  scene five panel 4: art not found (/comic/agentic/agentic-sam-frowns.svg)\nWARN  scene five panel 5: art not found (/comic/agentic/agentic-ticket.svg)\nWARN  scene five panel 6: art not found (/comic/agentic/agentic-empty-floor.svg)\nWARN  scene five panel 7: art not found (/comic/agentic/agentic-job-scheduled.svg)"
+    },
+    {
+      "name": "deslop",
+      "ok": true,
+      "command": "node scripts/comic-story-deslop.mjs",
+      "exitCode": 1,
+      "summary": "ok   story       agentic: clean"
+    },
+    {
+      "name": "layout",
+      "ok": true,
+      "command": "node C:\\Code\\MTWWebsite-clean\\scripts\\comics\\layout-check.mjs --story agentic-systems --scene five --json",
+      "exitCode": 0,
+      "summary": "{\n  \"story\": \"agentic\",\n  \"ok\": true,\n  \"scenes\": [\n    {\n      \"id\": \"five\",\n      \"boxes\": 7,\n      \"errors\": [],\n      \"warnings\": [],\n      \"signature\": \"0,0,0.65,0.6|0.65,0,0.35,0.3|0.65,0.3,0.35,0.35|0,0.6,0.2,0.4|0.2,0.6,0.25,0.4|0.45,0.6,0.25,0.4|0.7,0.6,0.3,0.4\"\n    }\n  ]\n}"
+    },
+    {
+      "name": "phone",
+      "ok": true,
+      "command": "checkComicPhone(five)",
+      "exitCode": 0,
+      "summary": ""
+    },
+    {
+      "name": "audio",
+      "ok": true,
+      "command": "node C:\\Code\\MTWWebsite-clean\\scripts\\comics\\audio-coverage.mjs --story agentic-systems --scene five --json",
+      "exitCode": 0,
+      "summary": "{\n  \"ok\": true,\n  \"scenes\": [\n    {\n      \"id\": \"five\",\n      \"boxes\": 7,\n      \"voiced\": 0,\n      \"unvoiced\": 10,\n      \"unvoicedList\": [\n        {\n          \"id\": \"five/agentic-floor19/0\",\n          \"who\": \"narrator\",\n          \"text\": \"Toronto. Keon Tower,\\nfloor 19. Thursday,\\n5 November, 5:00 p.m.\"\n        },\n        {\n          \"id\": \"five/agentic-floor19/1\",\n          \"who\": \"narrator\",\n          \"text\": \"Esposito Power & Light keeps Toronto's power on. Forty lineworkers climb on Monday at 6:00 a.m. Sam must verify each one's signed safety assessment first, or nobody goes up. Tonight, a new agent appeared in his records system.\"\n        },\n        {\n          \"id\": \"five/agentic-floor19/2\",\n          \"who\": \"narrator\",\n          \"text\": \"Sam Howe. Training,\\nEsposito Power & Light.\\nAllergic to slides.\"\n        },\n        {\n          \"id\": \"five/agentic-paper-tick/0\",\n          \"who\": \"sam\",\n          \"text\": \"Paper matches\\nthe record.\\nNext.\"\n        },\n        {"
+    }
+  ]
+}

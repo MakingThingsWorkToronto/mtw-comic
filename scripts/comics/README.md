@@ -22,10 +22,10 @@ Every build has an id (`<slug>-build-<buildId>`), a ledger at `wiki/comics-libra
 Each step names its input, the file it writes and the check that gates the next step. A step that fails its check is corrected once from the observed defect; a second failure stops the scene and reports.
 
 ### 0. Preflight
-`node scripts/comics/preflight.mjs --slug <slug> --build <id>` checks Codex, Python imaging, sharp, Playwright, the story file, free disk, the dev server on 8789, Studio on 8790, Git status of the story and STATUS ownership. Writes `preflight` into the ledger.
+`node scripts/comics/preflight.mjs --slug <slug> --build <id>` checks Codex, Python imaging, sharp, Playwright, the story file, free disk, the dev server on 8900, Studio on 8901, Git status of the story and STATUS ownership. Writes `preflight` into the ledger.
 
 ### 1. Story
-Input: the A page, the world bible (`wiki/site/comic-story.md`), the eight repair beats, the cast. Output: the story file with scenes, boxes (`r`, `img`, `alt`), balloons (words, kind, who, state, approximate x/y) and sound intent (`score`, `room`, `sfx`), but no art bindings yet. The writer follows `mtw-comic-story/references/storytelling.md` and `story-craft.md`.
+Input: the current comic brief or recovered exact script, the world bible (`wiki/site/comic-story.md`), the eight repair beats, the cast. Output: the story file with scenes, boxes (`r`, `img`, `alt`), balloons (words, kind, who, state, approximate x/y) and sound intent (`score`, `room`, `sfx`), but no art bindings yet. The writer follows `mtw-comic-story/references/storytelling.md` and `story-craft.md`.
 Checks: `comic-story-check.mjs --story` and `comic-story-deslop.mjs` from `site/`, `layout-check.mjs` (five or more boxes, a dominant box, no repeated geometry across scenes, valid phone sheets), `audio-coverage.mjs` (score and room declared, effects on half the boxes, silence intentional), then a cold read: a separate agent that has not seen the brief answers the acceptance questions from the story alone.
 Gate: Matt approves the words in Studio. Approved words are frozen; later steps move balloons but never change text.
 
@@ -34,7 +34,7 @@ One scene at a time. Input: the frozen scene. Output: `scenes/<scene>/scene-plan
 Check: every request has its cast references resolved by path and hash; `layout-check.mjs --scene` passes.
 
 ### 3. Box art
-`lane-run.mjs` runs each lane through the Codex image lane (`codex_lane.mjs`, read-only sandbox, foreground, at most four lanes at once). Every returned image is copied into the run folder and measured: width, height, real alpha, fit against the requested canvas. Output: `lane-manifest.json`.
+Codex runs the imagegen skill with its native image_gen tool. It resolves and inspects current local references, declares canonical destinations and registration provenance, and retains the genuine returned bytes. Job/box briefs can describe bounded independent work, but native generation does not call lane-run.mjs or the absent nested codex_lane.mjs backend. Measure real dimensions, alpha and fit; preserve every attempt. Use the maintained native comic importer or Studio producer with genuine tool provenance. Do not invent CLI receipt fields to satisfy a legacy adapter.
 Check: a reviewer agent reads every PNG at full size against D1 to D15, the cast sheet and the reference pages, and returns per box: pass or fail per item, the observed mouth and face rectangles of every speaker in normalized image coordinates, and whether the clear area is clear. Fail: one correction lane from the observed defect, then stop.
 
 ### 4. Planes
@@ -54,18 +54,21 @@ Check: `audio-coverage.mjs`: every box's words are voiced or listed as pending a
 Check: `comic-story-check.mjs --require-art` passes and `build-comics-library.mjs` validates.
 
 ### 8. Frames
-`frames-review.mjs` opens the real reader on 8789 and captures every box at its reveal, after its last balloon and, for moving boxes, mid-motion, on desktop, phone and reduced motion, with the box cropped out as well. Output: `frames/<scene>/index.json` and PNGs.
+`frames-review.mjs` opens the real reader on 8900 and captures every box at its reveal, after its last balloon and, for moving boxes, mid-motion, on desktop, phone and reduced motion, with the box cropped out as well. Output: `frames/<scene>/index.json` and PNGs.
 Check: no page errors and no failed requests; then a reviewer agent reads the frames and answers per frame: art loaded and filling the box, balloons readable and off every face, tails to the right mouth, the beat the story needs visible, planes moving where authored and still under reduced motion. Fail: one correction (lettering or art), then stop.
 Gate: `scene-gate.mjs --stage framed` passes. Matt can accept the scene from its frames in Studio.
 
 ### 9. Issue finish
-After every scene: `comic-story-check.mjs --registry`, the playback review, one `npm run build`, one STATUS line in the spec's wave format, and the issue shown in Studio. New speech for approved words is a separate paid step with its own authorization.
+After every scene is actually complete: the illustrated source and registry checks, current playback review, one coordinated build, and the issue shown in this repository's Studio. Failed scene/final checks stop the acceptance path. New speech for approved words is a separate paid step with its own authorization.
 
-## Orchestration
+## Orchestration and recovered issue 2
 
-- Claude Code: `.claude/workflows/comic-build.js` runs the steps above as a graph of subagents. Run it by name with `args` `{slug, build, stage: "story" | "scenes" | "finish", scenes?: [...], models?: {...}}`. It stops at the story gate and resumes from the ledger.
-- Studio: `wiki/workflows/comic-build.json` chains the procedures `comics-build-story` and `comics-build-scenes` with Matt's gates between them, so a build starts, pauses and finishes from `/m/workflows`.
-- Changes after a build go through the existing Studio feedback procedures; each lands as a new attempt in the same ledger, never as a hand edit of a catalog.
+- Studio's existing workflow engine runs `wiki/workflows/comic-build.json`. Its operation nodes and the three comic-build/check procedures default to Codex; per-step choices can explicitly choose another installed runner. Codex performs the procedure directly using its native imagegen tool. There is no required saved Claude DSL or nested image CLI.
+- `wiki/workflows/agentic-systems-resume-20261015.json` is the specific remaining-work definition for the recovered second issue. It begins at the pending human review gate, then uses the same scenes, checks and final acceptance steps with fixed slug/build and Codex defaults. Open [the resume workflow](http://127.0.0.1:8901/m/workflows/agentic-systems-resume-20261015). Starting it creates a new real run; no past `.state` run was invented.
+- The current ledger is `wiki/comics-library/records/agentic-systems-build-20261015/state.json`. The fresh exact-word `story-review.md` binds 10 scenes, 70 panels and 104 balloons to source SHA-256 `59e22d7231b28199294dcf9066d8194507bbb624da1c58aea462de39d8704c9e`. `story.approved` and `coldRead` remain null. There are no completed scenes. Historical state/review/first-scene gate bytes are preserved under `history/`; their old checks are not current passes.
+- The next step is to review those words and make the real story decision. Only an actual matching approval permits scene production; merely requesting recovery or starting a workflow does not approve the script. The scene procedure records the real gate/run proof when it transfers approval to the ledger.
+- `.claude/workflows/comic-build.js` remains an **optional legacy Claude Code DSL**, with context rooted in the current repo rather than a fixed workstation path. It is not invoked by the Studio/Codex path. Its legacy nested lane backend is not shipped in this standalone clone; do not run that route as though it were the native path. Claude usage must be an explicit current choice with its capabilities available.
+- The current Agentic issue stays `ready:false` while its new artwork is absent. The older illustrated source is archived data, not a live replacement. No new media, paid speech, commit, publication or human acceptance is implied by this restored workflow definition.
 
 ## Rules the checks enforce
 

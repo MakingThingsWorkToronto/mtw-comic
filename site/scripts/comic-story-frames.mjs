@@ -6,7 +6,7 @@
 // scene's art is inlined and fonts are ready before each shot. Also logs page errors and the engine's status.
 // Also the standalone reader: the shelf (/comics/), and one reader issue (/comics/<slug>/, default this story's issue):
 // its first panel, its NEXT page, the Issues overlay open, and a still (reduced-motion, ?reel=off) page. --no-reader skips.
-// Usage: node scripts/comic-story-frames.mjs --url http://127.0.0.1:8789/home-b/ [--out verification/comic-story/home]
+// Usage: node scripts/comic-story-frames.mjs --url http://127.0.0.1:8900/home-b/ [--out verification/comic-story/home]
 //        [--only desktop|phone] [--scene <id>] [--reader <slug>] [--no-reader] [--channel chrome]
 // One browser at a time across sessions: note the run in discussion/handoff/STATUS.md first.
 import { mkdirSync, writeFileSync } from 'node:fs';
@@ -19,7 +19,7 @@ import { freezeDevNotifications } from './comic-review-dev-notifications.mjs';
 
 const args = process.argv.slice(2);
 const opt = (name, def) => { const i = args.indexOf(`--${name}`); return i > -1 ? args[i + 1] : def; };
-const url = opt('url', 'http://127.0.0.1:8789/home-b/');
+const url = opt('url', 'http://127.0.0.1:8900/home-b/');
 const only = opt('only', null), oneScene = opt('scene', null);
 const html = await reviewText(`${url}${url.includes('?') ? '&' : '?'}reel=off`);
 const m = html.match(/<script type="application\/json" id="comic-story">([\s\S]*?)<\/script>/);

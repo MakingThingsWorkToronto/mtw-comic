@@ -2,7 +2,7 @@
 id: comics-build-story
 title: Comic build, stage story
 module: comics
-runner: claude
+runner: codex
 skill: mtw-comic-story
 idleMinutes: 90
 params:
@@ -25,8 +25,13 @@ models:
     model: gpt-6.1-sol
     effort: high
 ---
-Follow AGENTS.md or CLAUDE.md. This run is Matt's request to orchestrate the comic build workflow with subagents. Read `scripts/comics/README.md` first; it is the protocol.
 
-Parameters are under "This run". Run the saved Claude Code workflow `comic-build` with `args` `{ "slug": "<slug>", "build": "<build>", "stage": "story", "brief": "<brief or omit>" }`. It writes the story into `site/src/data/comic-stories/`, runs the four checks until they pass, has a cold reader answer the acceptance questions from the words alone, and writes `wiki/comics-library/records/<slug>-build-<build>/story-review.md` for Matt. Before it starts, add one ownership line at the top of `discussion/handoff/STATUS.md` naming the story file and the build ledger; preserve every other line.
+Read AGENTS.md, docs/authoring.md, scripts/comics/README.md and the local mtw-comic-story storytelling craft. Work in this independent comic repository, never a consulting-site checkout. Codex executes this procedure directly; it does not launch the saved Claude Code DSL or a nested Codex CLI.
 
-When the workflow returns, open the review sheet and the issue in Studio `/m/comics/issues/<id>` and report in five lines: the story in one sentence, scene and box counts, the cold-read result, the ledger path, and what Matt approves next. Do not start stage scenes, generate images or spend audio credits in this run. Do not commit.
+Resolve the issue slug through site/src/data/comic-stories/index.ts. For a recovered or existing script, preserve its exact words unless the current brief explicitly requests changes. In particular, Agentic Systems build 20261015 is the recovered third rewrite, not its legacy illustrated archive.
+
+Inspect Git status and current task ownership. Bind the ledger and review sheet under wiki/comics-library/records/<slug>-build-<build> to the actual source hash. Run the story-stage source, layout and audio-intent checks appropriate to an unillustrated draft; missing-art warnings are unfinished work, not completed artwork. Record actual exits and unresolved failures. Do not use a missing private website template or a historical check as a prerequisite or a current pass.
+
+When the brief calls for writing, write the requested story through the existing comic format and re-run the affected checks. If a cold reader actually reviews the exact words, save its answers, evidence and confusions; otherwise coldRead stays null. Produce story-review.md from the exact current panels and balloons. Any source change invalidates a previous review/approval binding.
+
+Leave story.status as awaiting-approval and story.approved null until the actual human decision. Report the story source/hash, scene and panel counts, checks actually run, unresolved confusions and the next story gate. Do not generate artwork or speech, infer human approval, publish, commit or push in this stage.

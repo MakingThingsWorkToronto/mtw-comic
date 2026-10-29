@@ -4,9 +4,11 @@ AGENTS.md is the instruction authority. Claude Code loads it through CLAUDE.md; 
 
 ## Commands
 
-Install Node 24+, then run `npm --prefix site ci`, `npm run build`, `npm test` and `npm run dev`. The preview is http://127.0.0.1:8789/. Claude Code and Codex run from the root with `claude` or `codex`; no private website checkout or MCP service is required.
+Install Node 24+, then install both parts with `npm --prefix site ci` and `npm --prefix apps/mtw ci`. Run `npm run dev` from this root: it starts the comic reader on http://127.0.0.1:8900/ and Comic Studio on http://127.0.0.1:8901/. `npm run all` and `npm run studio` use the same paired foreground launcher. Ctrl+C stops only services that launcher created; matching services from this repository are reused, and foreign busy ports are refused without moving to another port.
 
-For optional library authoring, install `npm --prefix apps/mtw ci` and run `npm run studio`. Studio is http://127.0.0.1:8790/ and operates on this repository. Library folders contain data; the application is under apps/mtw. Python image tools and optional media providers have their own documented dependencies; their setup is not needed to build or play the retained examples.
+In VS Code, choose **Comics: Studio + reader** in Run and Debug and press the green Play button. It runs the same launcher and opens Studio once both services are ready. `npm run reader` runs only the foreground reader for Studio's Start Preview action. `npm run test:launcher` checks startup ownership and cleanup using fake child services. The installed Astro public dev API is used directly so its CLI daemon cannot escape the launcher.
+
+Build with `npm run build`, check the player with `npm test` and `npm run test:runtime`, and check Studio with `npm --prefix apps/mtw test`. Claude Code and Codex run from this root with `claude` or `codex`; no private website checkout or MCP service is required. Library folders contain data; the application is under apps/mtw. Optional image tools and paid media providers have their own dependencies; playback and these local servers need no provider keys.
 
 The application registry includes only Comics, Images, Soundtrack, comic Workflows and the Operations needed to launch local authoring agents. There are no Journal, storage, schedule or spend modules. Image reference protection stays with Images. The browser reader has no consulting page templates, contact form, website playlist or parallax coordinator.
 

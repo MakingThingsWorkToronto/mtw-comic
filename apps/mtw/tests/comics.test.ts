@@ -15,6 +15,7 @@ import { castResolver, speechResolver, voiceResolver } from '../modules/comics/s
 import { ComicsStore, ConflictError, InvalidError, normalizeCatalog } from '../modules/comics/server/store';
 import type { CatalogFile } from '../modules/comics/server/store';
 import { media } from '../server/core/media';
+import { issueSummary } from '../modules/comics/server/views';
 import { FileDecisionLog } from '../server/core/decisions';
 import { FileLeases } from '../server/core/leases';
 import { FileWikiStore } from '../server/core/wiki-store';
@@ -76,6 +77,18 @@ describe('library projection', () => {
     expect(derived.comics.length).toBeGreaterThanOrEqual(4);
     expect(derived.characters).toHaveLength(readJson<{ characters: unknown[] }>(path.join(lib, 'characters.json')).characters.length);
     expect(derived.comics.every((c) => c.textReview.every((r) => r.storySource.sha256))).toBe(true);
+  });
+
+  it('opens every comic on this comic project and its paired local reader', async () => {
+    const library = new Library(repoRoot, (p) => Promise.resolve(readJson(path.join(repoRoot, p))), { snapshotFile: comicsSnapshot() });
+    const snap = await library.snapshot();
+    for (const comic of snap.derived.comics) {
+      const summary = issueSummary(snap, comic);
+      expect(new URL(summary.liveUrl).origin).toBe('https://comics.makingthings.work');
+      expect(new URL(summary.localUrl).origin).toBe('http://127.0.0.1:8900');
+      expect(new URL(summary.liveUrl).pathname).toBe(comic.path);
+      expect(new URL(summary.localUrl).pathname).toBe(comic.path);
+    }
   });
 });
 

@@ -107,9 +107,9 @@ export function issueSummary(snap: Snapshot, c: DerivedComic) {
     collection: c.collection,
     hook: c.hook,
     path: c.path,
-    liveUrl: `https://www.makingthings.work${c.path}`,
-    /** The local reader started by `npm run all` (Astro dev on 8787), for issues not yet published. */
-    localUrl: `http://localhost:8787${c.path}`,
+    liveUrl: `https://comics.makingthings.work${c.path}`,
+    /** The comic repository's paired foreground reader, including unpublished drafts. */
+    localUrl: `http://127.0.0.1:8900${c.path}`,
     bPage: c.bPage,
     cover: c.cover?.present ? mediaUrl(canonicalImage(c.cover.path)) ?? null : null,
     durationSeconds: c.durationSeconds,

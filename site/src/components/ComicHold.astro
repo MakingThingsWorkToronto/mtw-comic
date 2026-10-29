@@ -4,14 +4,15 @@
 // sweeping across them, and "Being inked." No controls, no boxes. On a -b page it fills the first screen and the page
 // continues below it; in the standalone reader it is the page.
 import '../styles/comic-story.css'; // the Comic Neue faces
-interface Props { issue: number; title: string; standalone?: boolean }
-const { issue, title, standalone = false } = Astro.props;
+interface Props { issue: number; title: string; standalone?: boolean; pendingLabel?: string }
+const { issue, title, standalone = false, pendingLabel = 'Artwork pending.' } = Astro.props;
 ---
-<section class:list={['cs-holdframe', { 'cs-holdframe--app': standalone }]} aria-label={`Issue ${issue}: ${title} Being inked.`}>
-  <div class="cs-holdframe__in" aria-hidden="true">
+<section class:list={['cs-holdframe', { 'cs-holdframe--app': standalone }]} aria-label={`Issue ${issue}: ${title} ${pendingLabel}`}>
+  <div class="cs-holdframe__in">
     <p class="cs-holdframe__no">No. {issue}</p>
     <p class="cs-holdframe__title">{title}</p>
-    <p class="cs-holdframe__state">Being inked.</p>
+    <p class="cs-holdframe__state">{pendingLabel}</p>
+    <p><a href="/comics/">Back to comics</a></p>
   </div>
 </section>
 <style>

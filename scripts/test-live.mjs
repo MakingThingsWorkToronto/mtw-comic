@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { comicMediaUrls } from './comics/media-urls.mjs';
 const base = process.argv[2];
-if (!base || !/^https?:\/\//.test(base)) throw Error('Usage: npm run test:live -- https://your-project.vercel.app or http://127.0.0.1:8789');
+if (!base || !/^https?:\/\//.test(base)) throw Error('Usage: npm run test:live -- https://your-project.vercel.app or http://127.0.0.1:8900');
 const root = path.resolve(import.meta.dirname, '..'), dist = path.join(root, 'site/dist');
 const requests = new Set(['/']), failed = [], pages = [];
 function add(value, relative = '/') {

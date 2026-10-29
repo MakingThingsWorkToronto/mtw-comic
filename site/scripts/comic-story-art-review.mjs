@@ -1,6 +1,6 @@
 // Actual reader crops and lettering against visually authored source-image subject regions.
 // Coordinate the shared browser/catalog slots before running. Does not grant visual or user approval.
-// node scripts/comic-story-art-review.mjs --manifest <json> [--base http://127.0.0.1:8789] [--story home] [--require-device-audit]
+// node scripts/comic-story-art-review.mjs --manifest <json> [--base http://127.0.0.1:8900] [--story home] [--require-device-audit]
 // Manifest: {stories:[{slug,scenes:[{id,width,height,panels:[{imageId,protectedSubjects:[{label,sourcePixelRect}]}]}]}]}
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
 import { randomUUID, createHash } from 'node:crypto';
@@ -16,7 +16,7 @@ const args = process.argv.slice(2), opt = (name, fallback) => {
 const manifestPath = opt('manifest');
 if (!manifestPath) throw new Error('Supply a reviewed source-subject manifest with --manifest');
 const input = JSON.parse(readFileSync(manifestPath, 'utf8'));
-const base = opt('base', 'http://127.0.0.1:8789');
+const base = opt('base', 'http://127.0.0.1:8900');
 const activeAliasCache=new Map();
 async function readActiveAlias(src) {
   const url=new URL(src,base);

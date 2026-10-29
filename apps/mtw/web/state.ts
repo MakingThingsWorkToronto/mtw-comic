@@ -25,7 +25,7 @@ export const wikiChanged = signal<{ module: string; paths: string[]; n: number }
 //
 //   // 3. Anything else (own fetch logic): react to matching events.
 //   useWikiChanged('journal', () => reload());                       // a module id
-//   useWikiChanged(['wiki/journal/queue.json', 'wiki/journal/*.md'], () => reload());   // repo-relative paths/globs
+//   useWikiChanged(['wiki/comics-library/characters.json', 'wiki/comics-library/*.json'], () => reload());
 //
 // A target without "/" is a module id; with "/" it is a path (a trailing /* or ** glob is allowed). '*' matches all.
 // After an SSE reconnect a synthetic {module: '*'} event fires so no change is missed while disconnected.

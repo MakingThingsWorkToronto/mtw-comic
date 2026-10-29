@@ -1,0 +1,472 @@
+{
+  "schemaVersion": 1,
+  "operation": "Recover latest second comic as an unfinished authoring draft",
+  "date": "2026-10-29",
+  "activeStory": {
+    "path": "site/src/data/comic-stories/agentic.ts",
+    "revision": "4b85fb0b053f33906bdb41612999c03aef24bbf0",
+    "gitBlob": "e8887554f7446623f9d23c9f81ef01c4d454a776",
+    "sha256": "59e22d7231b28199294dcf9066d8194507bbb624da1c58aea462de39d8704c9e",
+    "bytes": 84548,
+    "restoredByteIdenticalToGitBlob": true,
+    "ready": false,
+    "status": "authoring-draft; no new artwork generated"
+  },
+  "preservedDraft": {
+    "path": "wiki/comics-library/stories/agentic-systems-draft-20261015.json",
+    "sha256": "e710669c5bdd56c36a529903506f6e9b195ce9600093cf5c0c265e78612c1207",
+    "authoredObjectSemanticallyIdentical": true,
+    "canonicalObjectSha256": "cbeeb492141cdee3c11cb2364fd68017db01a22c0ec74ce99a2d5588fff50f4b"
+  },
+  "legacyArchive": {
+    "path": "wiki/comics-library/stories/agentic-systems-legacy-illustrated-20261027.json",
+    "sha256": "d62cc75652453dc34559005934e00b1f53e01f07a4f1cd63ab75a82521788f96",
+    "sourceSha256": "c74c232d9226d947ff634d8e06c46c1057245109675e2bc13381f05742275556",
+    "scenes": 21,
+    "panels": 53,
+    "publication": "Archive only; no legacy live route added"
+  },
+  "counts": {
+    "scenes": 10,
+    "panels": 70,
+    "balloons": 104,
+    "phoneSheets": 20,
+    "scenesWithArt": 0,
+    "sceneLayers": 0,
+    "panelViews": 0,
+    "speakerAnchors": 0,
+    "surfaceInventories": 0,
+    "savedSpeechBindings": 0
+  },
+  "priorBuildState": {
+    "recordPath": "wiki/comics-library/records/agentic-systems-build-20261015/state.json (main-site historical record; unchanged)",
+    "sourceSha256": "59e22d7231b28199294dcf9066d8194507bbb624da1c58aea462de39d8704c9e",
+    "matchesRecoveredSource": true,
+    "stage": "story",
+    "storyStatus": "awaiting-approval",
+    "approval": null,
+    "sceneBuildEntries": 0,
+    "historicalBlockage": "Oct15 ownership row says image lanes awaited story approval and free disk >= 5 GB (2.2 GB free at 16:05). This records that historical state, not a present approval requirement."
+  },
+  "staleStoryReview": {
+    "panelIds": 68,
+    "latestPanelIds": 70,
+    "onlyInReview": [
+      "agentic-backup-bar",
+      "agentic-card",
+      "agentic-certify-ask",
+      "agentic-claude-teal",
+      "agentic-codex-check",
+      "agentic-empty-floor",
+      "agentic-floor-two",
+      "agentic-paper",
+      "agentic-paper-tick",
+      "agentic-roster-insert",
+      "agentic-roster-wall",
+      "agentic-sam-adds",
+      "agentic-sam-frowns",
+      "agentic-spot-check",
+      "agentic-sutter-form",
+      "agentic-ticket"
+    ],
+    "onlyInLatest": [
+      "agentic-attach",
+      "agentic-claude-chat",
+      "agentic-codex-test",
+      "agentic-duplicates",
+      "agentic-four-checks",
+      "agentic-joan-trailer",
+      "agentic-next-batch",
+      "agentic-ocr-fields",
+      "agentic-qc-form",
+      "agentic-qc-printed",
+      "agentic-qc-sutter",
+      "agentic-qc-wall",
+      "agentic-repo-tree",
+      "agentic-scan-feed",
+      "agentic-scans-safe",
+      "agentic-sign-off",
+      "agentic-test-identity",
+      "agentic-write"
+    ],
+    "usableAsLatestApproval": false
+  },
+  "unfinishedAssets": {
+    "missingImplicitSvgFiles": 70,
+    "paths": [
+      "/comic/agentic/agentic-floor19.svg",
+      "/comic/agentic/agentic-scan-feed.svg",
+      "/comic/agentic/agentic-ocr-fields.svg",
+      "/comic/agentic/agentic-claude-chat.svg",
+      "/comic/agentic/agentic-duplicates.svg",
+      "/comic/agentic/agentic-new-account.svg",
+      "/comic/agentic/agentic-job-scheduled.svg",
+      "/comic/agentic/agentic-asleep.svg",
+      "/comic/agentic/agentic-agent-forms.svg",
+      "/comic/agentic/agentic-run-1.svg",
+      "/comic/agentic/agentic-run-2.svg",
+      "/comic/agentic/agentic-run-3.svg",
+      "/comic/agentic/agentic-run-4.svg",
+      "/comic/agentic/agentic-silhouette.svg",
+      "/comic/agentic/agentic-search.svg",
+      "/comic/agentic/agentic-chat-june.svg",
+      "/comic/agentic/agentic-chat-july.svg",
+      "/comic/agentic/agentic-fog.svg",
+      "/comic/agentic/agentic-scans-safe.svg",
+      "/comic/agentic/agentic-sam-call.svg",
+      "/comic/agentic/agentic-matt-phone.svg",
+      "/comic/agentic/agentic-codex-asked.svg",
+      "/comic/agentic/agentic-codex-done.svg",
+      "/comic/agentic/agentic-matt-arrives.svg",
+      "/comic/agentic/agentic-rebuilt-forty.svg",
+      "/comic/agentic/agentic-sam-realizes.svg",
+      "/comic/agentic/agentic-joan-trailer.svg",
+      "/comic/agentic/agentic-yard-arrive.svg",
+      "/comic/agentic/agentic-joan.svg",
+      "/comic/agentic/agentic-printout.svg",
+      "/comic/agentic/agentic-signature.svg",
+      "/comic/agentic/agentic-claude-asks.svg",
+      "/comic/agentic/agentic-rule.svg",
+      "/comic/agentic/agentic-four-checks.svg",
+      "/comic/agentic/agentic-repo.svg",
+      "/comic/agentic/agentic-repo-tree.svg",
+      "/comic/agentic/agentic-attach.svg",
+      "/comic/agentic/agentic-skill-file.svg",
+      "/comic/agentic/agentic-codex-test.svg",
+      "/comic/agentic/agentic-tower.svg",
+      "/comic/agentic/agentic-console.svg",
+      "/comic/agentic/agentic-role.svg",
+      "/comic/agentic/agentic-delete-removed.svg",
+      "/comic/agentic/agentic-test-identity.svg",
+      "/comic/agentic/agentic-owner-field.svg",
+      "/comic/agentic/agentic-closed-request.svg",
+      "/comic/agentic/agentic-floor-three.svg",
+      "/comic/agentic/agentic-replay-plan.svg",
+      "/comic/agentic/agentic-b2.svg",
+      "/comic/agentic/agentic-clock.svg",
+      "/comic/agentic/agentic-job-line.svg",
+      "/comic/agentic/agentic-reach.svg",
+      "/comic/agentic/agentic-denied.svg",
+      "/comic/agentic/agentic-sam-asks.svg",
+      "/comic/agentic/agentic-ember.svg",
+      "/comic/agentic/agentic-qc-wall.svg",
+      "/comic/agentic/agentic-qc-form.svg",
+      "/comic/agentic/agentic-qc-printed.svg",
+      "/comic/agentic/agentic-qc-sutter.svg",
+      "/comic/agentic/agentic-crew-board.svg",
+      "/comic/agentic/agentic-sign-off.svg",
+      "/comic/agentic/agentic-write.svg",
+      "/comic/agentic/agentic-floors-lit.svg",
+      "/comic/agentic/agentic-dawn-yard.svg",
+      "/comic/agentic/agentic-sam-signs.svg",
+      "/comic/agentic/agentic-matt-asks.svg",
+      "/comic/agentic/agentic-reassess.svg",
+      "/comic/agentic/agentic-empty-bays.svg",
+      "/comic/agentic/agentic-next-batch.svg",
+      "/comic/agentic/agentic-trucks-roll.svg"
+    ],
+    "finding": "No scene art or layer bindings and no panel views are authored. Old raster artwork is not matching proof for this rewrite. The holding frame must prevent speculative SVG loads."
+  },
+  "requiredCompletionWork": [
+    "Inspect current cast/model references and exact 70-panel words.",
+    "Produce and register matching comic artwork and responsive crops, preserving originals and every attempt.",
+    "Author per-view speaker anchors and operator-facing screen/paper graphics.",
+    "Integrate the requested separate agent/background/foreground planes, transmission/occlusion, story-clock motion and earned Second Brain floors.",
+    "Complete sound design, lettering, desktop/phone/reduced-motion playback and actual visual review.",
+    "Keep paid speech behind its actual voice/exact-word authorization.",
+    "Only mark ready when the new story has its own verified artwork; do not substitute the legacy comic."
+  ],
+  "scenes": [
+    {
+      "id": "five",
+      "title": "One: forty names.",
+      "panels": 7,
+      "panelIds": [
+        "agentic-floor19",
+        "agentic-scan-feed",
+        "agentic-ocr-fields",
+        "agentic-claude-chat",
+        "agentic-duplicates",
+        "agentic-new-account",
+        "agentic-job-scheduled"
+      ],
+      "phoneSheets": [
+        [
+          "agentic-floor19",
+          "agentic-scan-feed",
+          "agentic-ocr-fields"
+        ],
+        [
+          "agentic-claude-chat",
+          "agentic-duplicates",
+          "agentic-new-account",
+          "agentic-job-scheduled"
+        ]
+      ],
+      "art": false,
+      "layers": 0
+    },
+    {
+      "id": "nine",
+      "title": "Two: nine seconds.",
+      "panels": 7,
+      "panelIds": [
+        "agentic-asleep",
+        "agentic-agent-forms",
+        "agentic-run-1",
+        "agentic-run-2",
+        "agentic-run-3",
+        "agentic-run-4",
+        "agentic-silhouette"
+      ],
+      "phoneSheets": [
+        [
+          "agentic-asleep",
+          "agentic-agent-forms",
+          "agentic-run-1"
+        ],
+        [
+          "agentic-run-2",
+          "agentic-run-3",
+          "agentic-run-4",
+          "agentic-silhouette"
+        ]
+      ],
+      "art": false,
+      "layers": 0
+    },
+    {
+      "id": "call",
+      "title": "Three: nobody wrote it down.",
+      "panels": 7,
+      "panelIds": [
+        "agentic-search",
+        "agentic-chat-june",
+        "agentic-chat-july",
+        "agentic-fog",
+        "agentic-scans-safe",
+        "agentic-sam-call",
+        "agentic-matt-phone"
+      ],
+      "phoneSheets": [
+        [
+          "agentic-search",
+          "agentic-chat-june",
+          "agentic-chat-july"
+        ],
+        [
+          "agentic-fog",
+          "agentic-scans-safe",
+          "agentic-sam-call",
+          "agentic-matt-phone"
+        ]
+      ],
+      "art": false,
+      "layers": 0
+    },
+    {
+      "id": "rebuild",
+      "title": "Four: set to pass.",
+      "panels": 6,
+      "panelIds": [
+        "agentic-codex-asked",
+        "agentic-codex-done",
+        "agentic-matt-arrives",
+        "agentic-rebuilt-forty",
+        "agentic-sam-realizes",
+        "agentic-joan-trailer"
+      ],
+      "phoneSheets": [
+        [
+          "agentic-codex-asked",
+          "agentic-codex-done",
+          "agentic-matt-arrives"
+        ],
+        [
+          "agentic-rebuilt-forty",
+          "agentic-sam-realizes",
+          "agentic-joan-trailer"
+        ]
+      ],
+      "art": false,
+      "layers": 0
+    },
+    {
+      "id": "yard",
+      "title": "Five: not her ink.",
+      "panels": 7,
+      "panelIds": [
+        "agentic-yard-arrive",
+        "agentic-joan",
+        "agentic-printout",
+        "agentic-signature",
+        "agentic-claude-asks",
+        "agentic-rule",
+        "agentic-four-checks"
+      ],
+      "phoneSheets": [
+        [
+          "agentic-yard-arrive",
+          "agentic-joan",
+          "agentic-printout"
+        ],
+        [
+          "agentic-signature",
+          "agentic-claude-asks",
+          "agentic-rule",
+          "agentic-four-checks"
+        ]
+      ],
+      "art": false,
+      "layers": 0
+    },
+    {
+      "id": "brain",
+      "title": "Six: the first floor.",
+      "panels": 6,
+      "panelIds": [
+        "agentic-repo",
+        "agentic-repo-tree",
+        "agentic-attach",
+        "agentic-skill-file",
+        "agentic-codex-test",
+        "agentic-tower"
+      ],
+      "phoneSheets": [
+        [
+          "agentic-repo",
+          "agentic-repo-tree",
+          "agentic-attach"
+        ],
+        [
+          "agentic-skill-file",
+          "agentic-codex-test",
+          "agentic-tower"
+        ]
+      ],
+      "art": false,
+      "layers": 0
+    },
+    {
+      "id": "keys",
+      "title": "Seven: the keys.",
+      "panels": 8,
+      "panelIds": [
+        "agentic-console",
+        "agentic-role",
+        "agentic-delete-removed",
+        "agentic-test-identity",
+        "agentic-owner-field",
+        "agentic-closed-request",
+        "agentic-floor-three",
+        "agentic-replay-plan"
+      ],
+      "phoneSheets": [
+        [
+          "agentic-console",
+          "agentic-role",
+          "agentic-delete-removed",
+          "agentic-test-identity"
+        ],
+        [
+          "agentic-owner-field",
+          "agentic-closed-request",
+          "agentic-floor-three",
+          "agentic-replay-plan"
+        ]
+      ],
+      "art": false,
+      "layers": 0
+    },
+    {
+      "id": "replay",
+      "title": "Eight: same minute.",
+      "panels": 7,
+      "panelIds": [
+        "agentic-b2",
+        "agentic-clock",
+        "agentic-job-line",
+        "agentic-reach",
+        "agentic-denied",
+        "agentic-sam-asks",
+        "agentic-ember"
+      ],
+      "phoneSheets": [
+        [
+          "agentic-b2",
+          "agentic-clock",
+          "agentic-job-line"
+        ],
+        [
+          "agentic-reach",
+          "agentic-denied",
+          "agentic-sam-asks",
+          "agentic-ember"
+        ]
+      ],
+      "art": false,
+      "layers": 0
+    },
+    {
+      "id": "count",
+      "title": "Nine: twenty-nine.",
+      "panels": 8,
+      "panelIds": [
+        "agentic-qc-wall",
+        "agentic-qc-form",
+        "agentic-qc-printed",
+        "agentic-qc-sutter",
+        "agentic-crew-board",
+        "agentic-sign-off",
+        "agentic-write",
+        "agentic-floors-lit"
+      ],
+      "phoneSheets": [
+        [
+          "agentic-qc-wall",
+          "agentic-qc-form",
+          "agentic-qc-printed",
+          "agentic-qc-sutter"
+        ],
+        [
+          "agentic-crew-board",
+          "agentic-sign-off",
+          "agentic-write",
+          "agentic-floors-lit"
+        ]
+      ],
+      "art": false,
+      "layers": 0
+    },
+    {
+      "id": "monday",
+      "title": "Ten: 6:00 a.m.",
+      "panels": 7,
+      "panelIds": [
+        "agentic-dawn-yard",
+        "agentic-sam-signs",
+        "agentic-matt-asks",
+        "agentic-reassess",
+        "agentic-empty-bays",
+        "agentic-next-batch",
+        "agentic-trucks-roll"
+      ],
+      "phoneSheets": [
+        [
+          "agentic-dawn-yard",
+          "agentic-sam-signs",
+          "agentic-matt-asks",
+          "agentic-reassess"
+        ],
+        [
+          "agentic-empty-bays",
+          "agentic-next-batch",
+          "agentic-trucks-roll"
+        ]
+      ],
+      "art": false,
+      "layers": 0
+    }
+  ],
+  "scope": "No words changed, new art/audio generated, builds, browser checks, tests, commits or deployment in this recovery operation. Main-site files and historical archives remain untouched."
+}

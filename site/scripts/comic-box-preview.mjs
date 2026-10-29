@@ -1,6 +1,6 @@
 // Put new box art in front of Matt fast (skill: mtw-comic-story, "Fast path"). Copies images into site/public and
 // gives each named box its art: one image (staticArt) or a plane stack (two views: base, then layers + layerMotion).
-// The Astro dev server on 8789 shows the change at once. These are preview copies; canonical registration follows
+// The Astro dev server on 8900 shows the change at once. These are preview copies; canonical registration follows
 // in one wave and replaces each canonicalSource "pending-registration" binding.
 // Usage (from site/): node scripts/comic-box-preview.mjs <spec.json>
 // spec: { "story": "src/data/comic-stories/home.ts", "publicDir": "comic/home/preview-20261012", "fillAll": true,

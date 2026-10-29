@@ -2,13 +2,12 @@
 id: comics-run-checks
 title: Run comic story checks
 module: comics
-runner: claude
+runner: codex
 skill: mtw-comic-story
 params:
   - name: story
     label: Issue
-    type: select
-    options: [home, agentic, traditional, data-migrations, demo, all]
+    type: text
     required: true
 models:
   - runner: claude
@@ -18,10 +17,13 @@ models:
     model: gpt-6.1-sol
     effort: medium
 ---
-Read AGENTS.md, docs/authoring.md and the comic-story checks reference. Check only this standalone comic repository; no consulting pages, 8-bit player, private archive or sibling checkout is required.
 
-From site/, run node scripts/comic-story-check.mjs --story src/data/comic-stories/<story>.ts --require-art for the requested story. For all, check home, agentic, traditional and data-migrations, then node scripts/comic-story-check.mjs --registry --require-art. Registered standalone reader links and HTTPS related-page links are valid; deleted consulting page templates are not prerequisites.
+Read AGENTS.md, docs/authoring.md and the local comic-story checks reference. Codex runs this check procedure directly; the optional saved Claude DSL and a nested image CLI are not required. Check only this standalone comic repository.
 
-From the root run npm test, npm run test:runtime, node site/scripts/build-comics-library.mjs and node .claude/skills/mtw-soundtrack/scripts/comic-audio.mjs check. A build and browser review use the one coordinated slot when authorized. Use npm run test:live -- <origin> to check delivered media including runtime-created URLs.
+Resolve the story parameter as a registered slug or authored story id. The current aliases are agentic-systems -> agentic and traditional-systems -> traditional; home, data-migrations and demo use their authored names. For all, resolve each registered issue. Resolve a future registered issue through index.ts rather than inventing a file path.
 
-Report actual exit codes and each error with its story/scene/panel. Keep source validation, registration, decoded image delivery, native playback, listening and human approval separate. This check procedure does not generate assets, change words, infer approval, publish, commit or push. Report any missing source or failed check; do not replace it with an older website fixture.
+From site/, run node scripts/comic-story-check.mjs --story src/data/comic-stories/<resolved-source>.ts --require-art for an illustrated completion check, then node scripts/comic-story-check.mjs --registry --require-art. Registered standalone reader links and external HTTPS related-page links are valid; consulting website templates are not prerequisites. If the requested issue is an unillustrated draft, report its missing art as unfinished, not a passed completion check.
+
+From the root run npm test, npm run test:runtime, node site/scripts/build-comics-library.mjs and node .claude/skills/mtw-soundtrack/scripts/comic-audio.mjs check. Use one coordinated build/browser slot for any required current build and actual playback. npm run test:live -- <origin> checks delivered media including runtime-created URLs.
+
+Report actual commands/exits and each error with its story, scene and panel. Preserve distinctions between source validation, registration, image decode, native playback, listening and human approval. This procedure performs no generation, approval, publication, commit or push, and a failure prevents the workflow's acceptance gate.

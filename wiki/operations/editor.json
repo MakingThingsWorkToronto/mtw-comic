@@ -1,4 +1,4 @@
 {
-  "siteBaseUrl": "http://127.0.0.1:8789",
-  "siteStartCommand": "npm --prefix site run dev"
+  "siteBaseUrl": "http://127.0.0.1:8900",
+  "siteStartCommand": "npm run reader"
 }

@@ -11,8 +11,8 @@
     "providerPreviews": 61,
     "effectRecipes": 13,
     "ambientRecipes": 4,
-    "authoredEvents": 168,
-    "panels": 298,
+    "authoredEvents": 198,
+    "panels": 315,
     "speechDialogues": 101,
     "speechNarrations": 75,
     "soundEffectRecordings": 0,
@@ -57,7 +57,7 @@
     },
     {
       "path": "site/src/data/comic-stories/agentic.ts",
-      "sha256": "c74c232d9226d947ff634d8e06c46c1057245109675e2bc13381f05742275556"
+      "sha256": "59e22d7231b28199294dcf9066d8194507bbb624da1c58aea462de39d8704c9e"
     },
     {
       "path": "site/src/data/comic-stories/traditional.ts",
@@ -20038,6 +20038,22 @@
           "img": "home-tower-night",
           "gain": 0.25,
           "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "monday",
+          "panel": 0,
+          "img": "agentic-dawn-yard",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "monday",
+          "panel": 6,
+          "img": "agentic-trucks-roll",
+          "gain": 0.7,
+          "delay": 0
         }
       ],
       "reproduction": "Same preset graph and bounded timing; random noise and jitter produce non-identical waveforms. No recorded audio asset exists.",
@@ -20132,6 +20148,30 @@
           "delay": 0
         },
         {
+          "story": "agentic",
+          "scene": "five",
+          "panel": 5,
+          "img": "agentic-new-account",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "replay",
+          "panel": 4,
+          "img": "agentic-denied",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "count",
+          "panel": 2,
+          "img": "agentic-qc-printed",
+          "gain": 0.4,
+          "delay": 0
+        },
+        {
           "story": "traditional",
           "scene": "deed-proof",
           "panel": 1,
@@ -20205,6 +20245,14 @@
           "panel": 4,
           "img": "home-marco-calls",
           "gain": 0.3,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "call",
+          "panel": 5,
+          "img": "agentic-sam-call",
+          "gain": 0.7,
           "delay": 0
         }
       ],
@@ -20389,9 +20437,33 @@
         },
         {
           "story": "agentic",
-          "scene": "five-continued-1",
+          "scene": "five",
           "panel": 0,
-          "img": "agentic-paper-check",
+          "img": "agentic-floor19",
+          "gain": 0.4,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "five",
+          "panel": 1,
+          "img": "agentic-scan-feed",
+          "gain": 0.6,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "call",
+          "panel": 3,
+          "img": "agentic-fog",
+          "gain": 0.3,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "rebuild",
+          "panel": 5,
+          "img": "agentic-joan-trailer",
           "gain": 0.7,
           "delay": 0
         },
@@ -20399,30 +20471,38 @@
           "story": "agentic",
           "scene": "yard",
           "panel": 2,
-          "img": "agentic-claude-forms",
+          "img": "agentic-printout",
           "gain": 0.7,
           "delay": 0
         },
         {
           "story": "agentic",
-          "scene": "yard-lettering-2",
-          "panel": 2,
-          "img": "agentic-sunday-count",
-          "gain": 0.2,
+          "scene": "yard",
+          "panel": 5,
+          "img": "agentic-rule",
+          "gain": 0.4,
           "delay": 0
         },
         {
           "story": "agentic",
-          "scene": "procedure-rules",
-          "panel": 0,
-          "img": "agentic-process-rules",
-          "gain": 0.2,
+          "scene": "keys",
+          "panel": 5,
+          "img": "agentic-closed-request",
+          "gain": 0.7,
           "delay": 0
         },
         {
           "story": "agentic",
-          "scene": "monday-lettering-2",
-          "panel": 2,
+          "scene": "count",
+          "panel": 4,
+          "img": "agentic-crew-board",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "monday",
+          "panel": 1,
           "img": "agentic-sam-signs",
           "gain": 0.7,
           "delay": 0
@@ -20553,9 +20633,73 @@
         },
         {
           "story": "agentic",
-          "scene": "restore",
-          "panel": 1,
-          "img": "agentic-codex-rebuild",
+          "scene": "five",
+          "panel": 3,
+          "img": "agentic-claude-chat",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "call",
+          "panel": 0,
+          "img": "agentic-search",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "rebuild",
+          "panel": 0,
+          "img": "agentic-codex-asked",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "brain",
+          "panel": 0,
+          "img": "agentic-repo",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "brain",
+          "panel": 3,
+          "img": "agentic-skill-file",
+          "gain": 0.5,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "keys",
+          "panel": 0,
+          "img": "agentic-console",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "keys",
+          "panel": 3,
+          "img": "agentic-test-identity",
+          "gain": 0.5,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "replay",
+          "panel": 2,
+          "img": "agentic-job-line",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "count",
+          "panel": 0,
+          "img": "agentic-qc-wall",
           "gain": 0.7,
           "delay": 0
         },
@@ -20821,26 +20965,74 @@
         },
         {
           "story": "agentic",
-          "scene": "five-continued-1-lettering-2",
-          "panel": 1,
-          "img": "agentic-empty-floor",
-          "gain": 0.25,
+          "scene": "five",
+          "panel": 2,
+          "img": "agentic-ocr-fields",
+          "gain": 0.7,
           "delay": 0
         },
         {
           "story": "agentic",
-          "scene": "contained",
+          "scene": "call",
           "panel": 1,
-          "img": "agentic-access-revoked",
-          "gain": 0.42,
+          "img": "agentic-chat-june",
+          "gain": 0.7,
           "delay": 0
         },
         {
           "story": "agentic",
-          "scene": "procedure-permissions",
-          "panel": 0,
-          "img": "agentic-process-identity",
-          "gain": 0.2,
+          "scene": "call",
+          "panel": 4,
+          "img": "agentic-scans-safe",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "brain",
+          "panel": 1,
+          "img": "agentic-repo-tree",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "brain",
+          "panel": 4,
+          "img": "agentic-codex-test",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "keys",
+          "panel": 2,
+          "img": "agentic-delete-removed",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "count",
+          "panel": 1,
+          "img": "agentic-qc-form",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "count",
+          "panel": 6,
+          "img": "agentic-write",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "monday",
+          "panel": 3,
+          "img": "agentic-reassess",
+          "gain": 0.7,
           "delay": 0
         },
         {
@@ -21048,6 +21240,30 @@
           "delay": 0
         },
         {
+          "story": "agentic",
+          "scene": "rebuild",
+          "panel": 1,
+          "img": "agentic-codex-done",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "brain",
+          "panel": 2,
+          "img": "agentic-attach",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "replay",
+          "panel": 6,
+          "img": "agentic-ember",
+          "gain": 0.3,
+          "delay": 0
+        },
+        {
           "story": "demo",
           "scene": "p1",
           "panel": 7,
@@ -21129,6 +21345,22 @@
           "panel": 0,
           "img": "home-monday-desks",
           "gain": 0.2,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "nine",
+          "panel": 4,
+          "img": "agentic-run-3",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "replay",
+          "panel": 3,
+          "img": "agentic-reach",
+          "gain": 0.7,
           "delay": 0
         },
         {
@@ -21237,18 +21469,10 @@
         },
         {
           "story": "agentic",
-          "scene": "procedure-permissions",
+          "scene": "replay",
           "panel": 1,
-          "img": "agentic-process-test",
-          "gain": 0.2,
-          "delay": 0
-        },
-        {
-          "story": "agentic",
-          "scene": "gate",
-          "panel": 1,
-          "img": "agentic-b2-clock",
-          "gain": 0.42,
+          "img": "agentic-clock",
+          "gain": 0.7,
           "delay": 0
         },
         {
@@ -21361,17 +21585,25 @@
         },
         {
           "story": "agentic",
-          "scene": "restore-lettering-2",
-          "panel": 0,
-          "img": "agentic-matt-elevator",
+          "scene": "rebuild",
+          "panel": 2,
+          "img": "agentic-matt-arrives",
           "gain": 0.7,
           "delay": 0
         },
         {
           "story": "agentic",
-          "scene": "monday",
+          "scene": "yard",
+          "panel": 1,
+          "img": "agentic-joan",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "replay",
           "panel": 0,
-          "img": "agentic-trucks-dawn",
+          "img": "agentic-b2",
           "gain": 0.7,
           "delay": 0
         },
@@ -21469,10 +21701,34 @@
         },
         {
           "story": "agentic",
-          "scene": "nine-lettering-3",
+          "scene": "five",
+          "panel": 6,
+          "img": "agentic-job-scheduled",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "nine",
           "panel": 0,
+          "img": "agentic-asleep",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "nine",
+          "panel": 6,
           "img": "agentic-silhouette",
-          "gain": 0.45,
+          "gain": 0.6,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "keys",
+          "panel": 1,
+          "img": "agentic-role",
+          "gain": 0.7,
           "delay": 0
         },
         {
@@ -21596,63 +21852,47 @@
           "scene": "nine",
           "panel": 1,
           "img": "agentic-agent-forms",
+          "gain": 0.7,
+          "delay": 0
+        },
+        {
+          "story": "agentic",
+          "scene": "rebuild",
+          "panel": 3,
+          "img": "agentic-rebuilt-forty",
           "gain": 0.5,
           "delay": 0
         },
         {
           "story": "agentic",
-          "scene": "contained",
-          "panel": 2,
-          "img": "agentic-backup-scope",
-          "gain": 0.28,
-          "delay": 0
-        },
-        {
-          "story": "agentic",
-          "scene": "yard-lettering-2",
-          "panel": 0,
+          "scene": "yard",
+          "panel": 3,
           "img": "agentic-signature",
-          "gain": 0.38,
-          "delay": 3
-        },
-        {
-          "story": "agentic",
-          "scene": "yard-lettering-2",
-          "panel": 1,
-          "img": "agentic-claude-teal",
-          "gain": 0.16,
+          "gain": 0.7,
           "delay": 0
         },
         {
           "story": "agentic",
-          "scene": "procedure-rules",
-          "panel": 1,
-          "img": "agentic-process-initialize",
-          "gain": 0.16,
+          "scene": "brain",
+          "panel": 5,
+          "img": "agentic-tower",
+          "gain": 0.7,
           "delay": 0
         },
         {
           "story": "agentic",
-          "scene": "procedure-brain",
-          "panel": 0,
-          "img": "agentic-process-brain",
-          "gain": 0.18,
+          "scene": "keys",
+          "panel": 6,
+          "img": "agentic-floor-three",
+          "gain": 0.5,
           "delay": 0
         },
         {
           "story": "agentic",
-          "scene": "gate",
-          "panel": 2,
-          "img": "agentic-agent-reaches",
-          "gain": 0.45,
-          "delay": 0
-        },
-        {
-          "story": "agentic",
-          "scene": "gate-lettering-2",
-          "panel": 0,
-          "img": "agentic-codex-holds",
-          "gain": 0.22,
+          "scene": "count",
+          "panel": 7,
+          "img": "agentic-floors-lit",
+          "gain": 0.7,
           "delay": 0
         },
         {
@@ -22148,38 +22388,38 @@
         },
         {
           "story": "agentic",
-          "scene": "five-continued-1",
-          "panel": 0,
-          "img": "agentic-paper-check"
-        },
-        {
-          "story": "agentic",
-          "scene": "five-continued-1",
+          "scene": "five",
           "panel": 1,
-          "img": "agentic-crew-board"
+          "img": "agentic-scan-feed"
         },
         {
           "story": "agentic",
-          "scene": "five-continued-1",
+          "scene": "five",
           "panel": 2,
+          "img": "agentic-ocr-fields"
+        },
+        {
+          "story": "agentic",
+          "scene": "five",
+          "panel": 3,
+          "img": "agentic-claude-chat"
+        },
+        {
+          "story": "agentic",
+          "scene": "five",
+          "panel": 4,
+          "img": "agentic-duplicates"
+        },
+        {
+          "story": "agentic",
+          "scene": "five",
+          "panel": 5,
           "img": "agentic-new-account"
         },
         {
           "story": "agentic",
-          "scene": "five-continued-1-lettering-2",
-          "panel": 0,
-          "img": "agentic-blank-form"
-        },
-        {
-          "story": "agentic",
-          "scene": "five-continued-1-lettering-2",
-          "panel": 1,
-          "img": "agentic-empty-floor"
-        },
-        {
-          "story": "agentic",
-          "scene": "five-continued-1-lettering-2",
-          "panel": 2,
+          "scene": "five",
+          "panel": 6,
           "img": "agentic-job-scheduled"
         },
         {
@@ -22202,183 +22442,237 @@
         },
         {
           "story": "agentic",
-          "scene": "nine-lettering-2",
-          "panel": 0,
+          "scene": "nine",
+          "panel": 3,
           "img": "agentic-run-2"
         },
         {
           "story": "agentic",
-          "scene": "nine-lettering-2",
-          "panel": 1,
+          "scene": "nine",
+          "panel": 4,
           "img": "agentic-run-3"
         },
         {
           "story": "agentic",
-          "scene": "nine-lettering-2",
-          "panel": 2,
+          "scene": "nine",
+          "panel": 5,
           "img": "agentic-run-4"
         },
         {
           "story": "agentic",
-          "scene": "nine-lettering-3",
-          "panel": 0,
+          "scene": "nine",
+          "panel": 6,
           "img": "agentic-silhouette"
         },
         {
           "story": "agentic",
-          "scene": "contained",
+          "scene": "call",
           "panel": 0,
-          "img": "agentic-call-emergency"
+          "img": "agentic-search"
         },
         {
           "story": "agentic",
-          "scene": "contained",
+          "scene": "call",
+          "panel": 1,
+          "img": "agentic-chat-june"
+        },
+        {
+          "story": "agentic",
+          "scene": "call",
           "panel": 2,
-          "img": "agentic-backup-scope"
+          "img": "agentic-chat-july"
         },
         {
           "story": "agentic",
-          "scene": "contained-lettering-2",
+          "scene": "call",
+          "panel": 3,
+          "img": "agentic-fog"
+        },
+        {
+          "story": "agentic",
+          "scene": "call",
+          "panel": 4,
+          "img": "agentic-scans-safe"
+        },
+        {
+          "story": "agentic",
+          "scene": "call",
+          "panel": 5,
+          "img": "agentic-sam-call"
+        },
+        {
+          "story": "agentic",
+          "scene": "call",
+          "panel": 6,
+          "img": "agentic-matt-phone"
+        },
+        {
+          "story": "agentic",
+          "scene": "rebuild",
           "panel": 0,
-          "img": "agentic-schedule-not-proof"
+          "img": "agentic-codex-asked"
         },
         {
           "story": "agentic",
-          "scene": "contained-lettering-2",
+          "scene": "rebuild",
           "panel": 1,
-          "img": "agentic-supervisor-call"
+          "img": "agentic-codex-done"
         },
         {
           "story": "agentic",
-          "scene": "contained-lettering-2",
+          "scene": "rebuild",
           "panel": 2,
-          "img": "agentic-dawn-list"
+          "img": "agentic-matt-arrives"
         },
         {
           "story": "agentic",
-          "scene": "restore",
+          "scene": "rebuild",
+          "panel": 3,
+          "img": "agentic-rebuilt-forty"
+        },
+        {
+          "story": "agentic",
+          "scene": "rebuild",
+          "panel": 4,
+          "img": "agentic-sam-realizes"
+        },
+        {
+          "story": "agentic",
+          "scene": "rebuild",
+          "panel": 5,
+          "img": "agentic-joan-trailer"
+        },
+        {
+          "story": "agentic",
+          "scene": "brain",
           "panel": 0,
-          "img": "agentic-backup"
+          "img": "agentic-repo"
         },
         {
           "story": "agentic",
-          "scene": "restore",
+          "scene": "brain",
           "panel": 1,
-          "img": "agentic-codex-rebuild"
+          "img": "agentic-repo-tree"
         },
         {
           "story": "agentic",
-          "scene": "restore",
+          "scene": "brain",
           "panel": 2,
-          "img": "agentic-failed-climb"
+          "img": "agentic-attach"
         },
         {
           "story": "agentic",
-          "scene": "restore-lettering-2",
+          "scene": "brain",
+          "panel": 3,
+          "img": "agentic-skill-file"
+        },
+        {
+          "story": "agentic",
+          "scene": "brain",
+          "panel": 4,
+          "img": "agentic-codex-test"
+        },
+        {
+          "story": "agentic",
+          "scene": "brain",
+          "panel": 5,
+          "img": "agentic-tower"
+        },
+        {
+          "story": "agentic",
+          "scene": "keys",
           "panel": 0,
-          "img": "agentic-matt-elevator"
+          "img": "agentic-console"
         },
         {
           "story": "agentic",
-          "scene": "restore-lettering-2",
+          "scene": "keys",
           "panel": 1,
-          "img": "agentic-matt-reads"
+          "img": "agentic-role"
         },
         {
           "story": "agentic",
-          "scene": "restore-lettering-2",
+          "scene": "keys",
           "panel": 2,
-          "img": "agentic-matt-line"
+          "img": "agentic-delete-removed"
         },
         {
           "story": "agentic",
-          "scene": "yard",
+          "scene": "keys",
+          "panel": 3,
+          "img": "agentic-test-identity"
+        },
+        {
+          "story": "agentic",
+          "scene": "keys",
+          "panel": 4,
+          "img": "agentic-owner-field"
+        },
+        {
+          "story": "agentic",
+          "scene": "keys",
+          "panel": 5,
+          "img": "agentic-closed-request"
+        },
+        {
+          "story": "agentic",
+          "scene": "keys",
+          "panel": 6,
+          "img": "agentic-floor-three"
+        },
+        {
+          "story": "agentic",
+          "scene": "keys",
+          "panel": 7,
+          "img": "agentic-replay-plan"
+        },
+        {
+          "story": "agentic",
+          "scene": "count",
+          "panel": 0,
+          "img": "agentic-qc-wall"
+        },
+        {
+          "story": "agentic",
+          "scene": "count",
           "panel": 1,
-          "img": "agentic-joan"
+          "img": "agentic-qc-form"
         },
         {
           "story": "agentic",
-          "scene": "yard",
+          "scene": "count",
           "panel": 2,
-          "img": "agentic-claude-forms"
+          "img": "agentic-qc-printed"
         },
         {
           "story": "agentic",
-          "scene": "yard-lettering-2",
-          "panel": 0,
-          "img": "agentic-signature"
+          "scene": "count",
+          "panel": 3,
+          "img": "agentic-qc-sutter"
         },
         {
           "story": "agentic",
-          "scene": "yard-lettering-2",
-          "panel": 1,
-          "img": "agentic-claude-teal"
+          "scene": "count",
+          "panel": 4,
+          "img": "agentic-crew-board"
         },
         {
           "story": "agentic",
-          "scene": "yard-lettering-2",
-          "panel": 2,
-          "img": "agentic-sunday-count"
+          "scene": "count",
+          "panel": 5,
+          "img": "agentic-sign-off"
         },
         {
           "story": "agentic",
-          "scene": "procedure-rules",
-          "panel": 0,
-          "img": "agentic-process-rules"
+          "scene": "count",
+          "panel": 6,
+          "img": "agentic-write"
         },
         {
           "story": "agentic",
-          "scene": "procedure-rules",
-          "panel": 1,
-          "img": "agentic-process-initialize"
-        },
-        {
-          "story": "agentic",
-          "scene": "procedure-build",
-          "panel": 0,
-          "img": "agentic-process-build"
-        },
-        {
-          "story": "agentic",
-          "scene": "procedure-build",
-          "panel": 1,
-          "img": "agentic-process-roster"
-        },
-        {
-          "story": "agentic",
-          "scene": "procedure-permissions",
-          "panel": 0,
-          "img": "agentic-process-identity"
-        },
-        {
-          "story": "agentic",
-          "scene": "procedure-permissions",
-          "panel": 1,
-          "img": "agentic-process-test"
-        },
-        {
-          "story": "agentic",
-          "scene": "procedure-brain",
-          "panel": 0,
-          "img": "agentic-process-brain"
-        },
-        {
-          "story": "agentic",
-          "scene": "procedure-brain",
-          "panel": 1,
-          "img": "agentic-process-review"
-        },
-        {
-          "story": "agentic",
-          "scene": "monday-lettering-2",
-          "panel": 0,
-          "img": "agentic-brain-yard"
-        },
-        {
-          "story": "agentic",
-          "scene": "monday-lettering-2",
-          "panel": 1,
-          "img": "agentic-form-clipboard"
+          "scene": "count",
+          "panel": 7,
+          "img": "agentic-floors-lit"
         },
         {
           "story": "traditional",
@@ -23159,51 +23453,45 @@
         },
         {
           "story": "agentic",
-          "scene": "contained",
-          "panel": 1,
-          "img": "agentic-access-revoked"
-        },
-        {
-          "story": "agentic",
-          "scene": "gate",
+          "scene": "replay",
           "panel": 0,
           "img": "agentic-b2"
         },
         {
           "story": "agentic",
-          "scene": "gate",
+          "scene": "replay",
           "panel": 1,
-          "img": "agentic-b2-clock"
+          "img": "agentic-clock"
         },
         {
           "story": "agentic",
-          "scene": "gate",
+          "scene": "replay",
           "panel": 2,
-          "img": "agentic-agent-reaches"
+          "img": "agentic-job-line"
         },
         {
           "story": "agentic",
-          "scene": "gate-lettering-2",
-          "panel": 0,
-          "img": "agentic-codex-holds"
+          "scene": "replay",
+          "panel": 3,
+          "img": "agentic-reach"
         },
         {
           "story": "agentic",
-          "scene": "gate-lettering-2",
-          "panel": 1,
-          "img": "agentic-sam-denied"
+          "scene": "replay",
+          "panel": 4,
+          "img": "agentic-denied"
         },
         {
           "story": "agentic",
-          "scene": "gate-lettering-2",
-          "panel": 2,
-          "img": "agentic-eleven-ask"
+          "scene": "replay",
+          "panel": 5,
+          "img": "agentic-sam-asks"
         },
         {
           "story": "agentic",
-          "scene": "gate-lettering-3",
-          "panel": 0,
-          "img": "agentic-collar"
+          "scene": "replay",
+          "panel": 6,
+          "img": "agentic-ember"
         },
         {
           "story": "data-migrations",
@@ -23467,6 +23755,48 @@
           "img": "home-matt-names"
         },
         {
+          "story": "agentic",
+          "scene": "monday",
+          "panel": 0,
+          "img": "agentic-dawn-yard"
+        },
+        {
+          "story": "agentic",
+          "scene": "monday",
+          "panel": 1,
+          "img": "agentic-sam-signs"
+        },
+        {
+          "story": "agentic",
+          "scene": "monday",
+          "panel": 2,
+          "img": "agentic-matt-asks"
+        },
+        {
+          "story": "agentic",
+          "scene": "monday",
+          "panel": 3,
+          "img": "agentic-reassess"
+        },
+        {
+          "story": "agentic",
+          "scene": "monday",
+          "panel": 4,
+          "img": "agentic-empty-bays"
+        },
+        {
+          "story": "agentic",
+          "scene": "monday",
+          "panel": 5,
+          "img": "agentic-next-batch"
+        },
+        {
+          "story": "agentic",
+          "scene": "monday",
+          "panel": 6,
+          "img": "agentic-trucks-roll"
+        },
+        {
           "story": "demo",
           "scene": "darkseid",
           "panel": 4,
@@ -23507,27 +23837,39 @@
         },
         {
           "story": "agentic",
-          "scene": "monday",
-          "panel": 0,
-          "img": "agentic-trucks-dawn"
-        },
-        {
-          "story": "agentic",
-          "scene": "monday",
+          "scene": "yard",
           "panel": 1,
-          "img": "agentic-eleven-fence"
+          "img": "agentic-joan"
         },
         {
           "story": "agentic",
-          "scene": "monday",
+          "scene": "yard",
           "panel": 2,
-          "img": "agentic-joan-coffee"
+          "img": "agentic-printout"
         },
         {
           "story": "agentic",
-          "scene": "monday-lettering-2",
-          "panel": 2,
-          "img": "agentic-sam-signs"
+          "scene": "yard",
+          "panel": 3,
+          "img": "agentic-signature"
+        },
+        {
+          "story": "agentic",
+          "scene": "yard",
+          "panel": 4,
+          "img": "agentic-claude-asks"
+        },
+        {
+          "story": "agentic",
+          "scene": "yard",
+          "panel": 5,
+          "img": "agentic-rule"
+        },
+        {
+          "story": "agentic",
+          "scene": "yard",
+          "panel": 6,
+          "img": "agentic-four-checks"
         },
         {
           "story": "demo",

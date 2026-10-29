@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // The Comic B style check (skill: mtw-comic-story, checks.md; Matt, 2026-09-28: "visually verify you are in the style
 // boundary first with font and colors and bubble style"). One command:
-//   node scripts/comic-story-style-check.mjs [--url http://127.0.0.1:8789/comics/style-lab/] [--wait 20] [--no-codex]
+//   node scripts/comic-story-style-check.mjs [--url http://127.0.0.1:8900/comics/style-lab/] [--wait 20] [--no-codex]
 // 1. Waits while discussion/handoff/STATUS.md shows an open "browser run started" line without a later "stopped" (one
 //    browser at a time), then records its own start and stop there.
 // 2. Screenshots the style lab (Chrome, headless) at 1440x900 and 390x844: the comic and the lettering and colour sheet.
@@ -22,7 +22,7 @@ import { reviewDir, registerReview, recordDir, browserLock, waitForBrowser, libr
 
 const here = dirname(fileURLToPath(import.meta.url)), site = resolve(here, '..'), repo = resolve(site, '..');
 const args = process.argv.slice(2), opt = (n, d) => { const i = args.indexOf(`--${n}`); return i > -1 ? args[i + 1] : d; };
-const url = opt('url', 'http://127.0.0.1:8789/comics/style-lab/'), waitMin = +opt('wait', 20);
+const url = opt('url', 'http://127.0.0.1:8900/comics/style-lab/'), waitMin = +opt('wait', 20);
 const outDir = reviewDir('style-checks', null), refDir = join(repo, 'discussion/reference-comics');
 const refs = JSON.parse(readFileSync(join(here, 'comic-story-style-refs.json'), 'utf8')).crops;
 

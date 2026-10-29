@@ -9,7 +9,7 @@ function argValue(name: string): string | undefined {
 
 const appRoot = fileURLToPath(new URL('..', import.meta.url));
 const repoRoot = process.env.MTW_REPO_ROOT ?? path.resolve(appRoot, '..', '..');
-const port = Number(argValue('--port') ?? process.env.MTW_PORT ?? 8790);
+const port = Number(argValue('--port') ?? process.env.MTW_PORT ?? 8901);
 const dev = process.argv.includes('--dev');
 
 const app = await startApp({ repoRoot, appRoot, port, dev });

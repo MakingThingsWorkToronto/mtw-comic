@@ -420,4 +420,6 @@ export interface ComicIssue {
   hook: string;
   /** False until the issue is verified: its -b page and reader page show a dark holding frame ("Being inked."). */
   ready: boolean;
+  /** Factual state shown while an issue is withheld from playback. */
+  pendingLabel?: string;
 }

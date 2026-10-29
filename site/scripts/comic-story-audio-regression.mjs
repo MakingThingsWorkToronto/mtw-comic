@@ -71,7 +71,7 @@ function fixture({ muted = false, score = 0 } = {}) {
   const muteBtn = { setAttribute: (key, value) => { attributes[key] = value; }, addEventListener: (type, callback) => { clicks[type] = callback; } };
   const scene = { b: 0, l: 100, score, room: 'none', panels: [] };
   const sandbox = vm.createContext({
-    window, Audio, URL, URLSearchParams, q: new URLSearchParams(), document: { baseURI: 'http://localhost:8789/comics/test/', hidden: false, addEventListener(type, callback) { documentListeners[type] = callback; } },
+    window, Audio, URL, URLSearchParams, q: new URLSearchParams(), document: { baseURI: 'http://localhost:8900/comics/test/', hidden: false, addEventListener(type, callback) { documentListeners[type] = callback; } },
     localStorage: { getItem: () => muted ? 'off' : 'on' }, sessionStorage: { getItem: key => stored[key] || '{}', setItem(key, value) { stored[key] = value; } },
     MutationObserver: class { constructor(callback) { env.leave = callback; } observe() {} }, root: { hasAttribute: () => true },
     story: { music: { src: '/song.mp3', offset: 0, credit: 'test' }, next: { b: 100 }, beats: 100 },

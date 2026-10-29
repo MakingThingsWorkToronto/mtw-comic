@@ -47,7 +47,7 @@ const config = {
 };
 const label = (i: (typeof comicIssues)[number]) => `No. ${i.story.issue}: ${i.story.title.replace(/\.$/, '')}`;
 ---
-{!ready && <ComicHold issue={story.issue} title={story.title} standalone={standalone} />}
+{!ready && <ComicHold issue={story.issue} title={story.title} standalone={standalone} pendingLabel={issue?.pendingLabel} />}
 {ready && (<Fragment>
 <link rel="preload" href="/fonts/kalam-700.woff2" as="font" type="font/woff2" crossorigin />
 <script is:inline define:vars={{ standalone }}>

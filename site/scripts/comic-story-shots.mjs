@@ -12,7 +12,7 @@ import { chromium } from 'playwright';
 import { reviewDir, registerReview, browserLock, waitForBrowser, library } from './comic-story-library.mjs';
 
 const args = process.argv.slice(2), opt = (n, d) => { const i = args.indexOf(`--${n}`); return i > -1 ? args[i + 1] : d; };
-const origin = opt('origin', 'http://localhost:8789'), path = opt('path', '/home-b/'), scene = opt('scene', null), beat = opt('beat', '0'), extra = opt('query', '');
+const origin = opt('origin', 'http://localhost:8900'), path = opt('path', '/home-b/'), scene = opt('scene', null), beat = opt('beat', '0'), extra = opt('query', '');
 const out = opt('out', null) ? resolve(opt('out')) : reviewDir('browser-shots'), label = opt('label', `${path.replace(/\W+/g, '-').replace(/^-|-$/g, '') || 'page'}-${scene || 'start'}-${beat}`);
 const waitMin = +opt('wait', 20), evalJs = opt('eval', null);
 if (!resolve(out).startsWith(join(library, 'assets', 'experiments', 'comic-b'))) { console.error(`--out must be inside the image library's Comic B folder, not ${out}`); process.exit(2); }

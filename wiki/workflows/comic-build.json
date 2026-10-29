@@ -2,23 +2,91 @@
   "id": "comic-build",
   "title": "Comic build",
   "domain": "Comics",
-  "description": "Build one Comic B issue from scratch with the comic build framework (scripts/comics/README.md): write and check the story, Matt approves the words, then every scene is planned, drawn through Codex lanes, reviewed at full size, layered, lettered, scored, registered, bound and frame-reviewed on 8789, one scene at a time; Matt accepts the issue; voices follow as their own paid step.",
+  "description": "Build a comic through native Codex procedures in this repository: prepare exact words, pause for human story approval, then generate matching art with the native image tool, register, bind and review each scene before final checks and acceptance. Claude orchestration is optional; no nested CLI image backend is required.",
   "inputs": [
-    { "name": "slug", "label": "Issue slug (/comics/<slug>/)", "required": true },
-    { "name": "build", "label": "Build id (e.g. 20261015)", "required": true },
-    { "name": "brief", "label": "Story brief from Matt (what must change)" }
+    {
+      "name": "slug",
+      "label": "Issue slug (/comics/<slug>/)",
+      "required": true
+    },
+    {
+      "name": "build",
+      "label": "Build id (e.g. 20261015)",
+      "required": true
+    },
+    {
+      "name": "brief",
+      "label": "Story brief from Matt (what must change)"
+    }
   ],
   "nodes": [
-    { "id": "story", "label": "Write and check the story", "kind": "operation", "operation": "comics-build-story", "params": { "slug": "{{input.slug}}", "build": "{{input.build}}", "brief": "{{input.brief}}" }, "note": "Stage story of the comic-build workflow: writer, four checks, cold read, review sheet in wiki/comics-library/records/<slug>-build-<build>/story-review.md." },
-    { "id": "approve-story", "label": "Approve the words", "kind": "human-gate", "noteRequired": false, "note": "Read story-review.md and the issue in /m/comics. Approve freezes every word; later steps move balloons but never change text. Reject with what to change; then start a new run of this workflow with that note as the brief (the engine does not loop back)." },
-    { "id": "scenes", "label": "Build every scene", "kind": "operation", "operation": "comics-build-scenes", "params": { "slug": "{{input.slug}}", "build": "{{input.build}}", "note": "{{approve-story}}" }, "note": "Stage scenes: one scene at a time; Codex lanes, full-size reviews, planes cut from masters, lettering from measured faces, sound, one registration per scene, binding, frames on 8789 reviewed frame by frame. Stops after one correction per defect and reports the rest." },
-    { "id": "finish", "label": "Issue checks and build", "kind": "operation", "operation": "comics-run-checks", "params": { "story": "{{input.slug}}" } },
-    { "id": "accept-issue", "label": "Accept the issue", "kind": "human-gate", "note": "Play /comics/<slug>/ on 8789 on desktop and phone. Accept, or reject with the scene and box ids that fail; each goes back through the scene step as a new attempt in the same ledger. Voices come after acceptance: approve each line in the issue review in /m/comics and generate it there (comics-generate-speech, one balloon at a time, paid)." }
+    {
+      "id": "story",
+      "label": "Write and check the story",
+      "kind": "operation",
+      "operation": "comics-build-story",
+      "params": {
+        "slug": "{{input.slug}}",
+        "build": "{{input.build}}",
+        "brief": "{{input.brief}}"
+      },
+      "note": "Codex prepares the story, honest source-check/cold-read results and exact-word review sheet. Preserve an existing requested script; do not substitute a legacy illustrated issue.",
+      "runner": "codex"
+    },
+    {
+      "id": "approve-story",
+      "label": "Approve the words",
+      "kind": "human-gate",
+      "noteRequired": false,
+      "note": "Read story-review.md and the issue in /m/comics. Approve freezes every word; later steps move balloons but never change text. Reject with what to change; then start a new run of this workflow with that note as the brief (the engine does not loop back)."
+    },
+    {
+      "id": "scenes",
+      "label": "Build every scene",
+      "kind": "operation",
+      "operation": "comics-build-scenes",
+      "params": {
+        "slug": "{{input.slug}}",
+        "build": "{{input.build}}",
+        "note": "{{approve-story}}"
+      },
+      "note": "Codex uses native imagegen and retained local comic helpers, one inspected composition before any authorized parallel batch. No saved Claude DSL or missing codex_lane helper is required. Register every attempt and keep the words frozen.",
+      "runner": "codex"
+    },
+    {
+      "id": "finish",
+      "label": "Issue checks and build",
+      "kind": "operation",
+      "operation": "comics-run-checks",
+      "params": {
+        "story": "{{input.slug}}"
+      },
+      "runner": "codex",
+      "note": "Run the exact requested issue checks. A failed check prevents acceptance; no new assets or approvals are produced by this step."
+    },
+    {
+      "id": "accept-issue",
+      "label": "Accept the issue",
+      "kind": "human-gate",
+      "note": "Play /comics/<slug>/ on 8900 on desktop and phone. Accept, or reject with the scene and box ids that fail; each goes back through the scene step as a new attempt in the same ledger. Voices come after acceptance: approve each line in the issue review in /m/comics and generate it there (comics-generate-speech, one balloon at a time, paid)."
+    }
   ],
   "edges": [
-    { "from": "story", "to": "approve-story" },
-    { "from": "approve-story", "to": "scenes" },
-    { "from": "scenes", "to": "finish", "when": "always" },
-    { "from": "finish", "to": "accept-issue", "when": "always" }
+    {
+      "from": "story",
+      "to": "approve-story"
+    },
+    {
+      "from": "approve-story",
+      "to": "scenes"
+    },
+    {
+      "from": "scenes",
+      "to": "finish"
+    },
+    {
+      "from": "finish",
+      "to": "accept-issue"
+    }
   ]
 }

@@ -1,4 +1,4 @@
-import { mkdirSync, mkdtempSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
+import { mkdirSync, mkdtempSync, readFileSync, rmSync, unlinkSync, writeFileSync } from 'node:fs';
 import http from 'node:http';
 import os from 'node:os';
 import path from 'node:path';
@@ -308,7 +308,19 @@ describe('save route: compare-and-swap, leases and decisions', () => {
     expect(v.staleApprovals).toBe(1);
     expect(v.cast).toContain('dana');
     const cfg = await h.get('/api/comics/editor/config');
-    expect(cfg.siteBaseUrl).toBe('http://127.0.0.1:8787');
+    expect(cfg.siteBaseUrl).toBe('http://127.0.0.1:8900');
+  });
+
+  it('keeps a corrupt editor config on the comic preview and honors an explicit preview', async () => {
+    const configFile = path.join(tmp, 'wiki', 'operations', 'editor.json');
+    try {
+      writeFileSync(configFile, '{broken JSON');
+      expect((await h.get('/api/comics/editor/config')).siteBaseUrl).toBe('http://127.0.0.1:8900');
+      writeFileSync(configFile, JSON.stringify({ siteBaseUrl: 'http://127.0.0.1:8799/', siteStartCommand: 'npm run dev' }));
+      expect(await h.get('/api/comics/editor/config')).toMatchObject({ siteBaseUrl: 'http://127.0.0.1:8799', siteStartCommand: 'npm run dev' });
+    } finally {
+      unlinkSync(configFile);
+    }
   });
 
   it('saves one line, logs a decision and returns the new hash', async () => {
@@ -364,7 +376,7 @@ describe('save route: compare-and-swap, leases and decisions', () => {
   });
 });
 
-describe('website preview start route', () => {
+describe('comic preview start route', () => {
   let tmp = '';
   let h: ModuleHarness;
   const spawned: { title: string; runner: string; module?: string }[] = [];
@@ -396,7 +408,7 @@ describe('website preview start route', () => {
     expect((await h.get('/api/comics/editor/site/status')).up).toBe(false);
     const first = await h.post('/api/comics/editor/site/start', {});
     expect(first.body).toMatchObject({ up: false, terminal: 't-1', started: true });
-    expect(spawned).toEqual([{ runner: 'shell', title: 'Website preview', module: 'comics' }]);
+    expect(spawned).toEqual([{ runner: 'shell', title: 'Comic preview', module: 'comics' }]);
     expect(written).toEqual([{ id: 't-1', data: 'npm run dev --prefix site\r' }]);
     const again = await h.post('/api/comics/editor/site/start', {});
     expect(again.body).toMatchObject({ terminal: 't-1', started: false });
@@ -517,7 +529,7 @@ describe('retime(...) save route', () => {
   });
 });
 
-describe('portOpen (website preview status)', () => {
+describe('portOpen (comic preview status)', () => {
   it('reports a listening server as up even when its pages render slowly, and a closed port as down', async () => {
     // A server that never answers requests: the old timed page fetch called this "down".
     const slow = http.createServer(() => undefined);

@@ -15,7 +15,7 @@ npm test
 npm run dev
 ```
 
-Open http://127.0.0.1:8789/. Start an agent with `claude` or `codex` from this root and ask it to reproduce the README. Optional Blender authoring requires Blender; optional paid media work requires your own environment keys and explicit approval.
+Open http://127.0.0.1:8900/. Start an agent with `claude` or `codex` from this root and ask it to reproduce the README. Optional Blender authoring requires Blender; optional paid media work requires your own environment keys and explicit approval.
 
 ## Authoring
 

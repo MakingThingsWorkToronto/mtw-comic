@@ -1,0 +1,61 @@
+{
+  "id": "agentic-systems-resume-20261015",
+  "title": "Resume issue 2 — recovered new comic",
+  "domain": "Comics",
+  "description": "Continue the recovered Oct15 third rewrite: 10 scenes, 70 panels, 104 balloons, no new artwork yet. This definition restores the remaining steps; it does not invent an earlier Studio run.",
+  "notice": "Pending human review of source SHA-256 59e22d7231b28199294dcf9066d8194507bbb624da1c58aea462de39d8704c9e. Old illustrated data is archived, not a substitute. No provider request starts before the story gate is actually approved.",
+  "inputs": [],
+  "nodes": [
+    {
+      "id": "approve-story",
+      "label": "Review and approve the recovered words",
+      "kind": "human-gate",
+      "noteRequired": false,
+      "note": "Read wiki/comics-library/records/agentic-systems-build-20261015/story-review.md and the recovered source. Approve only if these exact words are accepted; reject with the required changes. This recovery has not approved them."
+    },
+    {
+      "id": "scenes",
+      "label": "Build the new comic scenes with Codex",
+      "kind": "operation",
+      "operation": "comics-build-scenes",
+      "runner": "codex",
+      "params": {
+        "slug": "agentic-systems",
+        "build": "20261015",
+        "note": "{{approve-story}}"
+      },
+      "note": "Native imagegen, actual full-size inspection, separate planes, lettering, sound, canonical registration and real reader review. Existing slop is not a completed step."
+    },
+    {
+      "id": "finish",
+      "label": "Check the complete new issue",
+      "kind": "operation",
+      "operation": "comics-run-checks",
+      "runner": "codex",
+      "params": {
+        "story": "agentic"
+      },
+      "note": "A failed scene or final check stops the path to acceptance."
+    },
+    {
+      "id": "accept-issue",
+      "label": "Review and accept the new comic",
+      "kind": "human-gate",
+      "note": "Inspect the actual new desktop, phone and reduced-motion reader and sound. Acceptance, publication and any new paid speech remain distinct decisions."
+    }
+  ],
+  "edges": [
+    {
+      "from": "approve-story",
+      "to": "scenes"
+    },
+    {
+      "from": "scenes",
+      "to": "finish"
+    },
+    {
+      "from": "finish",
+      "to": "accept-issue"
+    }
+  ]
+}

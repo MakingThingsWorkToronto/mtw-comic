@@ -1,0 +1,22 @@
+Create and pursue this goal: Complete the NEW second comic, “The keys to production,” in the independent comics repository.
+
+Work only in C:\Code\MTWWebsite-comics. Do not use the consulting website checkout or its wiki/assets. Read AGENTS.md, README.md and the local comic-story/imagegen skills.
+
+Resume the recovered build, not a new story:
+- Source: site/src/data/comic-stories/agentic.ts — recovered SHA-256 59e22d7231b28199294dcf9066d8194507bbb624da1c58aea462de39d8704c9e.
+- Latest story: 10 scenes, 70 panels, 104 balloons, 20 phone sheets. It has no finished artwork yet.
+- State/review: wiki/comics-library/records/agentic-systems-build-20261015/.
+- Workflow: wiki/workflows/agentic-systems-resume-20261015.json.
+- Recovery provenance: wiki/comics-library/stories/agentic-systems-recovery-20261029.json.
+
+Start the repository's paired launcher. The comic demo is http://127.0.0.1:8900 and its own Studio is http://127.0.0.1:8901. Open /m/workflows/agentic-systems-resume-20261015 in that Studio. Use Codex for the remaining operation steps. Do not invoke the old Claude-only workflow entry point or a missing nested CLI image runner.
+
+The restored resume workflow starts at the actual pending story-review gate. Present the fresh current review for my decision once; do not fabricate approval or rerun the story-writing stage. Keep the recovered words and causal story intact. The old 21-scene illustrated version is an archive, not a replacement or a source of relabelled scenes.
+
+After the actual story approval, use bounded parallel agents to complete the real remaining scene work. Inspect one complete new scene in the reader before batching the others. Use native image generation with the current cast/reference inputs. Create raster comic artwork, not 70 placeholder SVGs. Preserve and register every attempt through the maintained producers.
+
+Integrate the intended new features where the storyboard calls for them: real source-bound layers and views, full-colour agent projection with genuine separation from solid humans/props, purposeful clock-driven motion, protected faces and evidence, correctly aimed balloons, readable desktop/phone layouts, and shared transport. Verify pause, seek, replay, reduced motion and media loading in the actual reader. Reuse matching saved audio; new paid speech still needs its exact-word/voice authorization.
+
+Resume from the ledger's real completed/pending stages. Keep one catalog writer, one integrating story writer, one build and one browser. Do not hide failures, weaken checks, silently approve gates or substitute older art/story data.
+
+Finish all 10 scenes, inspect the actual changed compositions and mix, run the relevant story/art/registration/Studio/player checks, build and demonstrate the completed issue locally. Set ready:true only when the NEW comic genuinely passes. Commit and push exact owned paths. After I accept the finished issue, deploy it to https://comics.makingthings.work and verify the live comic and its media. Report exact remaining blockers honestly.

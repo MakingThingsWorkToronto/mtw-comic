@@ -31,14 +31,14 @@ export function checkActiveArt(active, annotation) {
   const expected=Array.isArray(sources)&&sources.find(s=>s.viewId===active.viewId && s.canonicalSource?.path===active.canonicalSource?.path && s.canonicalSource?.sha256===active.canonicalSource?.sha256);
   if (!expected) return {errors:['missing/stale actual selected view/source annotation'],geometryOnly:true};
   if (!Array.isArray(expected.sourceDimensions)||expected.sourceDimensions.length!==2||expected.sourceDimensions.some(v=>!Number.isFinite(v)||v<=0)) errors.push('selected source needs exact canonical dimensions');
-  const alias=(expected.aliases||[]).find(a=>a.src===active.src || a.src===new URL(active.src,'http://localhost:8789').pathname);
+  const alias=(expected.aliases||[]).find(a=>a.src===active.src || a.src===new URL(active.src,'http://localhost:8900').pathname);
   if (!alias || !Array.isArray(alias.dimensions)||JSON.stringify(alias.dimensions)!==JSON.stringify(active.nativeDimensions)) errors.push('selected decoded alias dimensions/source are missing or stale');
   if (!active.actualAliasSha256||!alias?.sha256||active.actualAliasSha256!==alias.sha256) errors.push('actual selected alias byte hash is missing or stale');
   if (!Array.isArray(expected.protectedSubjects)||!expected.protectedSubjects.length) errors.push('selected source has no observed protected subjects');
   if ((active.planes||[]).some(p=>p.nativeDimensions&&JSON.stringify(p.nativeDimensions)!==JSON.stringify(active.nativeDimensions))) errors.push('aligned group canvas dimensions differ');
   if (active.kind==='view-group'||active.kind==='scene-group') for(const plane of active.planes||[]) {
     const row=expected.planes?.find(p=>p.id===plane.id&&p.canonicalSource?.path===plane.canonicalSource?.path&&p.canonicalSource?.sha256===plane.canonicalSource?.sha256);
-    const aliasRow=row?.aliases?.find(a=>a.src===plane.src||a.src===new URL(plane.src,'http://localhost:8789').pathname);
+    const aliasRow=row?.aliases?.find(a=>a.src===plane.src||a.src===new URL(plane.src,'http://localhost:8900').pathname);
     if(!row||!aliasRow||aliasRow.sha256!==plane.actualAliasSha256||JSON.stringify(aliasRow.dimensions)!==JSON.stringify(plane.nativeDimensions)||plane.aliasDecodeMismatch||plane.aliasReadError)errors.push('selected plane source/alias binding is missing or stale: '+plane.id);
     if(plane.nativeDimensions){const size=plane.backgroundSize,box=plane.rect,css=plane.cssSize,ratio=(active.devicePixelRatio||1);if(size[0]/plane.nativeDimensions[0]*box[2]/css[0]*ratio>1.001||size[1]/plane.nativeDimensions[1]*box[3]/css[1]*ratio>1.001)errors.push('selected plane native pixels insufficient for CSS×DPR: '+plane.id);}
   }

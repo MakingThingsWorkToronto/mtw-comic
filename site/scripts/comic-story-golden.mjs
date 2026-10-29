@@ -20,7 +20,7 @@ import { reviewDir, registerReview, browserLock, waitForBrowser } from './comic-
 
 const here = dirname(fileURLToPath(import.meta.url)), repo = resolve(here, '..', '..');
 const args = process.argv.slice(2), opt = (n, d) => { const i = args.indexOf(`--${n}`); return i > -1 ? args[i + 1] : d; };
-const origin = opt('origin', 'http://localhost:8789'), capture = args.includes('--capture');
+const origin = opt('origin', 'http://localhost:8900'), capture = args.includes('--capture');
 const gold = join(repo, '.claude/skills/mtw-comic-story/assets/golden'), gold2 = join(repo, '.codex/skills/mtw-comic-story/assets/golden');
 const TARGETS = [
   { id: 'lab', path: '/comics/style-lab/', query: 'mute&reel=off&bg=grey', pixels: true },

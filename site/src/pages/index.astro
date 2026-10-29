@@ -17,12 +17,12 @@ import '../styles/comic-story.css'; // the Comic Neue faces
     <ol class="shelf__list" data-shelf>
       {comicIssues.map((i) => (
         <li class="shelf__item">
-          <a class="cover" href={`/comics/${i.slug}/`}>
-            <span class="cover__art"><img src={artSrc(i.cover, i.story)} style={{ objectPosition: artPosition(i.cover) }} alt="" decoding="async" /></span>
+          <a class="cover" href={`/comics/${i.slug}/`} data-ready={String(i.ready)}>
+            <span class="cover__art">{i.ready && <img src={artSrc(i.cover, i.story)} style={{ objectPosition: artPosition(i.cover) }} alt="" decoding="async" />}</span>
             <span class="cover__mast"><span class="cover__no">{i.story.issue}</span></span>
             <span class="cover__title">{i.story.title}</span>
             <span class="cover__villain">{i.hook}</span>
-            <span class="cover__read">Read <span aria-hidden="true">→</span></span>
+            <span class="cover__read">{i.ready ? <>Read <span aria-hidden="true">→</span></> : (i.pendingLabel || 'Artwork pending.')}</span>
           </a>
         </li>
       ))}

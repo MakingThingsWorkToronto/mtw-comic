@@ -1,4 +1,4 @@
-import { createReadStream, existsSync, statSync } from 'node:fs';
+import { createReadStream, existsSync, readFileSync, statSync } from 'node:fs';
 import http from 'node:http';
 import type { IncomingMessage, ServerResponse } from 'node:http';
 import type { Duplex } from 'node:stream';
@@ -117,6 +117,11 @@ function hostAllowed(hostHeader: string | undefined): boolean {
   return host === 'localhost' || host === '127.0.0.1' || host === '::1';
 }
 
+function projectIdentity(repoRoot: string): { id: string | null; repoRoot: string } {
+  try { return { id: JSON.parse(readFileSync(path.join(repoRoot, 'package.json'), 'utf8')).name ?? null, repoRoot }; }
+  catch { return { id: null, repoRoot }; }
+}
+
 export function buildApiRouter(core: Core): ApiRouter {
   const api = new ApiRouter();
   const parse = <T>(schema: z.ZodType<T, z.ZodTypeDef, unknown>, body: unknown): T => {
@@ -125,7 +130,7 @@ export function buildApiRouter(core: Core): ApiRouter {
     return r.data;
   };
 
-  api.get('/api/health', () => ({ ok: true }));
+  api.get('/api/health', () => ({ ok: true, project: projectIdentity(core.repoRoot) }));
   api.get('/api/modules', () => serverModules.map((m) => m.meta));
   api.get('/api/home', async () => {
     const home = await buildHomeSummary(serverModules, core);

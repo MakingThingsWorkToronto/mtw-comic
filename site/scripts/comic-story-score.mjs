@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Native Chrome sound-control and authored-score regression. Controller state proves routing/unlock,
 // not audible quality. No autoplay-policy override, forced clicks, or direct sound-toggle calls.
-// Usage: node scripts/comic-story-score.mjs [--origin http://localhost:8789] [--path /comics/home/]
+// Usage: node scripts/comic-story-score.mjs [--origin http://localhost:8900] [--path /comics/home/]
 //        [--out verification/comic-story/sound.json] [--headed] [--audible]
 import { chromium } from 'playwright';
 import { mkdirSync, writeFileSync } from 'node:fs';
@@ -10,7 +10,7 @@ import { browserLock, waitForBrowser } from './comic-story-library.mjs';
 
 const args = process.argv.slice(2);
 const opt = (name, fallback) => { const i = args.indexOf(`--${name}`); return i < 0 ? fallback : args[i + 1]; };
-const origin = opt('origin', 'http://localhost:8789');
+const origin = opt('origin', 'http://localhost:8900');
 const selected = opt('path', null);
 const paths = selected ? [selected] : ['/comics/home/', '/comics/agentic-systems/', '/comics/traditional-systems/', '/comics/data-migrations/'];
 const output = resolve(opt('out', 'verification/comic-story/sound.json'));

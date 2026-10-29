@@ -29,7 +29,7 @@ afterAll(async () => {
 describe('the shipped comic workflow', () => {
   it('loads the comic build and resolves every procedure', async () => {
     const loaded = await loadWorkflows(h.services);
-    expect(loaded.map(l => l.id)).toEqual(['comic-build']);
+    expect(loaded.map(l => l.id).sort()).toEqual(['agentic-systems-resume-20261015', 'comic-build']);
     for (const l of loaded) expect(l.problems).toEqual([]);
   });
   it('refuses missing inputs and starts only the comic story step', async () => {
