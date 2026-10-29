@@ -31,8 +31,11 @@ const { story, mode = 'page', still = false } = Astro.props;
 const standalone = mode === 'standalone';
 const issue = comicIssues.find((i) => i.story.id === story.id);
 const nb = issue ? neighbours(issue) : null;
-// Not verified yet (registry `ready: false`): a dark holding frame instead of the comic, and no engine.
-const ready = issue ? issue.ready : true;
+// Drafts keep their public hold. Only an explicit local Studio preview gets the draft player in development.
+const editorPreview = import.meta.env.DEV
+  && ['127.0.0.1', 'localhost'].includes(Astro.url.hostname)
+  && ['http://127.0.0.1:8901', 'http://localhost:8901'].includes(Astro.url.searchParams.get('editor') ?? '');
+const ready = (issue ? issue.ready : true) || editorPreview;
 const src = (img: string) => artSrc(img, story);
 const config = {
   mode,

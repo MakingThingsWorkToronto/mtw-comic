@@ -10,7 +10,7 @@ import { comicIssues } from '../../data/comic-stories/index';
 export function getStaticPaths() {
   return comicIssues.map((i) => ({ params: { issue: i.slug }, props: { slug: i.slug } }));
 }
-const { slug } = Astro.props as { slug: string };
+const slug = (Astro.props as { slug?: string }).slug ?? Astro.params.issue;
 const issue = comicIssues.find((i) => i.slug === slug)!;
 const s = issue.story;
 const title = `Comics No. ${s.issue}: ${s.title.replace(/\.$/, '')}`;

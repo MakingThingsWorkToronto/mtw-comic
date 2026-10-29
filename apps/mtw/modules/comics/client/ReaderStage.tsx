@@ -203,7 +203,7 @@ export function ReaderStage(p: ReaderStageProps) {
   // Play starts one beat early so the warmed-up reader crosses the box's reveal and fires its effects on time
   // (starting exactly on the reveal beat skipped a delay-0 effect); the still view starts on the box itself.
   const beat = Math.max(0, p.at - (p.playing ? 1 : 0.01));
-  const src = slug ? proxied(`/comics/${slug}/?scene=${encodeURIComponent(p.scene)}&beat=${beat}${p.playing ? '' : '&hold&mute'}${preview.query}&studioFrame=1&v=${encodeURIComponent(p.version)}`) + `#studio-${previewMode}` : '';
+  const src = slug ? proxied(`/comics/${slug}/?editor=${encodeURIComponent(window.location.origin)}&scene=${encodeURIComponent(p.scene)}&beat=${beat}${p.playing ? '' : '&hold&mute'}${preview.query}&studioFrame=1&v=${encodeURIComponent(p.version)}`) + `#studio-${previewMode}` : '';
   const want = useRef(src);
   want.current = src;
 

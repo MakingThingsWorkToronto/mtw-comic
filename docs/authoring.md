@@ -8,6 +8,8 @@ Install Node 24+, then install both parts with `npm --prefix site ci` and `npm -
 
 In VS Code, choose **Comics: Studio + reader** in Run and Debug and press the green Play button. It runs the same launcher and opens Studio once both services are ready. `npm run reader` runs only the foreground reader for Studio's Start Preview action. `npm run test:launcher` checks startup ownership and cleanup using fake child services. The installed Astro public dev API is used directly so its CLI daemon cannot escape the launcher.
 
+Unfinished issues render their draft player only in local development previews carrying the explicit Studio origin (`?editor=http%3A%2F%2F127.0.0.1%3A8901`, or localhost). Normal reader visits and production builds keep the artwork-pending hold; previewing a draft does not change its approval or readiness.
+
 Build with `npm run build`, check the player with `npm test` and `npm run test:runtime`, and check Studio with `npm --prefix apps/mtw test`. Claude Code and Codex run from this root with `claude` or `codex`; no private website checkout or MCP service is required. Library folders contain data; the application is under apps/mtw. Optional image tools and paid media providers have their own dependencies; playback and these local servers need no provider keys.
 
 The application registry includes only Comics, Images, Soundtrack, comic Workflows and the Operations needed to launch local authoring agents. There are no Journal, storage, schedule or spend modules. Image reference protection stays with Images. The browser reader has no consulting page templates, contact form, website playlist or parallax coordinator.

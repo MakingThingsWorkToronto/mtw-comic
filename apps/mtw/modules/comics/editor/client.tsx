@@ -195,8 +195,8 @@ function Editor({ issue, query }: { issue: string; query: URLSearchParams }) {
   const useDirect = direct && !!siteOrigin;
   const src = useMemo(() => {
     if (!view || !cfg) return '';
-    const q = `${scene ? `scene=${encodeURIComponent(scene)}&` : ''}beat=${beat}&hold&mute`;
-    if (useDirect) return `${cfg.siteBaseUrl.replace(/\/$/, '')}/comics/${view.issue.slug}/?editor=${encodeURIComponent(window.location.origin)}&${q}`;
+    const q = `editor=${encodeURIComponent(window.location.origin)}&${scene ? `scene=${encodeURIComponent(scene)}&` : ''}beat=${beat}&hold&mute`;
+    if (useDirect) return `${cfg.siteBaseUrl.replace(/\/$/, '')}/comics/${view.issue.slug}/?${q}`;
     return proxied(`/comics/${view.issue.slug}/?${q}`, cfg.proxy);
   }, [view?.issue.slug, cfg, scene, beat, frameKey, useDirect]);
 
