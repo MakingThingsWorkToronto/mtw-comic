@@ -5,6 +5,7 @@
 /tests/
 /.claude/
 /.codex/
+/.state/
 /node_modules/
 /site/node_modules/
 /site/dist/
