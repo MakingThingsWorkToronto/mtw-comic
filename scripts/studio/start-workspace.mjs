@@ -62,7 +62,7 @@ async function startStudio({ repoRoot, port, built }) {
   };
   try {
     await new Promise((resolve, reject) => {
-      const timer = setTimeout(() => reject(new Error('Studio did not become ready within 30 seconds.')), 30000);
+      const timer = setTimeout(() => reject(new Error('Studio did not become ready within 120 seconds.')), 120000);
       const finish = (error) => { clearTimeout(timer); child.off('message', ready); child.off('exit', failed); child.off('error', finish); error ? reject(error) : resolve(); };
       const ready = message => { if (message === 'ready') finish(); };
       const failed = code => finish(new Error(`Studio exited before readiness (${code}).`));
@@ -121,4 +121,4 @@ export async function runWorkspace(args = process.argv.slice(2)) {
   workspace.studioClosed?.then(code => { if (!stopping) { console.error(`Studio stopped (${code}); closing its owned reader.`); void stop(code || 1); } });
 }
 
-if (process.argv[1] && path.resolve(process.argv[1]) === SCRIPT) runWorkspace().catch(error => { console.error(error.message); process.exitCode = 1; });
+if (process.argv[1] && path.resolve(process.argv[1]) === SCRIPT) runWorkspace().catch(error => { console.error(error.message); process.exit(1); });
