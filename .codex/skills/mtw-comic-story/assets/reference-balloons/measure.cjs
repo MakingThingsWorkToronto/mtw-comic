@@ -1,4 +1,4 @@
-const sharp = require('C:/Code/MTWWebsite-clean/site/node_modules/sharp');
+const sharp = require('C:/Code/MTW/mtw-website/site/node_modules/sharp');
 const fs = require('fs');
 const SP = process.argv[2];
 const sel = JSON.parse(fs.readFileSync(SP + '/sel.json'));

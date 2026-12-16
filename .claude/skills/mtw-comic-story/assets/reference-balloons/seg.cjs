@@ -1,4 +1,4 @@
-const sharp=require('C:/Code/MTWWebsite-clean/site/node_modules/sharp');const fs=require('fs');
+const sharp=require('C:/Code/MTW/mtw-website/site/node_modules/sharp');const fs=require('fs');
 const SP=process.argv[2];const files=fs.readdirSync(SP).filter(f=>/^[^_].*\.png$/.test(f)&&!f.includes('ov'));
 (async()=>{const all={};
 for(const f of files){const {data,info}=await sharp(SP+'/'+f).removeAlpha().raw().toBuffer({resolveWithObject:true});

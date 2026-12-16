@@ -1,5 +1,5 @@
 const fs = require('fs');
-const sharp = require('C:/Code/MTWWebsite-clean/site/node_modules/sharp');
+const sharp = require('C:/Code/MTW/mtw-website/site/node_modules/sharp');
 const SP = process.argv[2]; const OUT = process.argv[3];
 const S = JSON.parse(fs.readFileSync(SP + '/shapes-raw.json'));
 const q = (a, p) => { a = a.filter((v) => Number.isFinite(v)).sort((x, y) => x - y); if (!a.length) return null; const i = (a.length - 1) * p; const lo = Math.floor(i), hi = Math.ceil(i); return +(a[lo] + (a[hi] - a[lo]) * (i - lo)).toFixed(3); };

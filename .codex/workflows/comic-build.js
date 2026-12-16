@@ -27,7 +27,7 @@ const CODEX = { model: 'gpt-6.1-sol', effort: 'low', timeout: 560, ...(A.codex |
 const MAX_LANES = A.maxLanes || 4
 const LEDGER = `wiki/comics-library/records/${slug}-build-${build}/state.json`
 const TRANSPORT = `.codex/worktrees/comic-build-${slug}-${build}`
-const ctx = `Comic build ${slug} / ${build}. Protocol: scripts/comics/README.md (read it first). Ledger: ${LEDGER}. Transport: ${TRANSPORT}. Work from the repo root C:\\Code\\MTWWebsite-clean. Never commit. Never edit a catalog by hand. Return only the structured result.`
+const ctx = `Comic build ${slug} / ${build}. Protocol: scripts/comics/README.md (read it first). Ledger: ${LEDGER}. Transport: ${TRANSPORT}. Work from the repo root C:\\Code\\MTW\\mtw-website. Never commit. Never edit a catalog by hand. Return only the structured result.`
 const mo = (model) => (model ? { model } : {})
 
 // Serialize shared resources: the story file (one writer), the registry (one producer), the browser (one browser).

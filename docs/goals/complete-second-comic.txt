@@ -1,6 +1,6 @@
 Create and pursue this goal: Complete the NEW second comic, “The keys to production,” in the independent comics repository.
 
-Work only in C:\Code\MTWWebsite-comics. Do not use the consulting website checkout or its wiki/assets. Read AGENTS.md, README.md and the local comic-story/imagegen skills.
+Work only in C:\Code\MTW\mtw-comic. Do not use the consulting website checkout or its wiki/assets. Read AGENTS.md, README.md and the local comic-story/imagegen skills.
 
 Resume the recovered build, not a new story:
 - Source: site/src/data/comic-stories/agentic.ts — recovered SHA-256 59e22d7231b28199294dcf9066d8194507bbb624da1c58aea462de39d8704c9e.
