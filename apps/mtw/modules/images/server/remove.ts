@@ -107,7 +107,7 @@ export const hashFile = (file: string): Promise<string> =>
     createReadStream(file).on('data', (d) => h.update(d)).on('error', reject).on('end', () => resolve(h.digest('hex')));
   });
 
-/** `archiveRoot` from wiki/operations/storage/config.json (default C:/MTW-archive/); refused when inside the repo. */
+/** `archiveRoot` from wiki/comics-library/archive.json (default: `comic-art-archive` beside the repo); refused when inside the repo. */
 export function archiveRoot(repoRoot: string): string {
   let root = path.join(path.dirname(repoRoot), 'comic-art-archive');
   try {
