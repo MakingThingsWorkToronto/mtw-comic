@@ -12,3 +12,7 @@
 /site/.astro/
 /site/verification/
 /*.log
+/.env
+/.env.*
+/site/.env
+/site/.env.*
