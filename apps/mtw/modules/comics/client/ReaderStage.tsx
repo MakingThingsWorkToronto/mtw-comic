@@ -221,7 +221,11 @@ export function ReaderStage(p: ReaderStageProps) {
       if (!r) return setError('The reader did not start in the frame.');
       const t1 = performance.now();
       while (!r.status().loaded && performance.now() - t1 < 3000) await wait(100);
-      const B = 60 / (p.bpm > 0 ? p.bpm : 90);
+      // Seek with the tempo the reader itself plays (its story JSON), not the caller's: a caller's default of 90 bpm
+      // overshot every later scene of a 97.5 bpm issue into the next one, which then showed no boxes.
+      let readerBpm = 0;
+      try { readerBpm = Number((JSON.parse(el?.contentDocument?.getElementById('comic-story')?.textContent ?? '{}') as { bpm?: number }).bpm) || 0; } catch { readerBpm = 0; }
+      const B = 60 / (readerBpm > 0 ? readerBpm : p.bpm > 0 ? p.bpm : 90);
       const sceneB = r.status().beat - beat;
       if (!p.playing) {
         const list = r.reviewFrames(p.scene)?.frames ?? [];

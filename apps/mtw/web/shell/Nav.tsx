@@ -1,6 +1,8 @@
 import { signal } from '@preact/signals';
 import { useEffect } from 'preact/hooks';
 import { clientModules } from '../../modules/client-registry';
+
+const SIMPLE_MENU = ['comics'];
 import { IconButton } from '../ui/Button';
 import { Link } from './Link';
 import { NavIcon } from './navIcons';
@@ -72,7 +74,8 @@ export function Nav() {
   const groups = GROUPS.map((group) => ({
     group,
     items: clientModules
-      .filter((m) => (m.meta.nav.group ?? 'Studio') === group)
+      // Simplified Studio (Matt, 2026-12-16: "drastically simplify studio"): the menu shows only Comics; other modules still open by URL.
+      .filter((m) => SIMPLE_MENU.includes(m.meta.id) && (m.meta.nav.group ?? 'Studio') === group)
       .sort((x, y) => x.meta.nav.order - y.meta.nav.order)
       .map((m) => ({ id: m.meta.id, label: m.meta.nav.label, href: buildUrl(m.meta.id) })),
   })).filter((g) => g.items.length > 0);
@@ -80,7 +83,7 @@ export function Nav() {
     <>
     <div class="nav-backdrop" data-open={navOpen.value} onClick={() => (navOpen.value = false)} aria-hidden="true" />
     <nav class="nav" id="module-nav" aria-label="Modules" data-open={navOpen.value}>
-      {link({ id: '', label: 'Home', href: '/' })}
+
       {groups.map((g) => (
         <div class="nav-group" role="group" aria-labelledby={`nav-group-${g.group}`} key={g.group} data-closed={closedGroups.value.includes(g.group)}>
           <button

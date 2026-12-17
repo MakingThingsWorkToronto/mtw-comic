@@ -103,7 +103,9 @@ export function IssueView({ id, query }: { id: string; query: URLSearchParams })
   if (gone) return <EmptyState>This issue is no longer in the comics library.</EmptyState>;
   if (error) return <EmptyState>{error}</EmptyState>;
   if (!data) return <EmptyState>Loading.</EmptyState>;
-  const gaps = Object.entries(data.coverage).filter(([, v]) => v.length);
+  // Coverage also carries counts (panelsWithMotion) and panel records ({ sceneId, panel, id }); only non-empty lists are gaps.
+  const gapItem = (x: unknown): string => (x && typeof x === 'object' ? (({ sceneId, panel, id }: { sceneId?: string; panel?: number; id?: string }) => `${sceneId ?? '?'} ${panel ?? '?'}${id ? ` (${id})` : ''}`)(x as { sceneId?: string; panel?: number; id?: string }) : String(x));
+  const gaps = Object.entries(data.coverage as Record<string, unknown>).filter((e): e is [string, unknown[]] => Array.isArray(e[1]) && e[1].length > 0);
   return (
     <div class={`stack ${del.zoneClass}`} ref={del.ref} {...del.zoneAttrs}>
       <div class="page-head">
@@ -138,7 +140,7 @@ export function IssueView({ id, query }: { id: string; query: URLSearchParams })
           {data.reviews.approved}/{data.reviews.total}
         </span>
       </Link>
-      {gaps.length > 0 && <p class="muted">{gaps.map(([k, v]) => `${k.replace(/([A-Z])/g, ' $1').toLowerCase()}: ${v.join(', ')}`).join(' · ')}</p>}
+      {gaps.length > 0 && <p class="muted">{gaps.map(([k, v]) => `${k.replace(/([A-Z])/g, ' $1').toLowerCase()}: ${v.length > 12 ? `${v.length} — ${v.slice(0, 12).map(gapItem).join(', ')}, …` : v.map(gapItem).join(', ')}`).join(' · ')}</p>}
       <IssueScenes issue={data.id} rows={data.scenes} pages={pages} query={query} watch={watch} onSettle={reloadAll} />
     </div>
   );

@@ -5,7 +5,7 @@
  */
 export const navigationArt: Partial<Record<string, `/${string}`>> = {
   "home-tower-night": "/comic/navigation/home-tower-night-20261008.webp",
-  "agentic-floor19": "/comic/navigation/agentic-floor19-20261008.webp",
+  "agentic-floor19": "/comic/navigation/agentic-floor19-20261216.webp",
   "trad-dana-desk": "/comic/navigation/trad-dana-desk-20261008.webp",
   "dm-records-room": "/comic/navigation/dm-records-room-20261008.webp",
   "home-phone-sam": "/comic/navigation/home-phone-sam-20261008.webp",

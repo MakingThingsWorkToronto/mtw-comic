@@ -5,19 +5,32 @@
   "createdAt": null,
   "storyPath": "site/src/data/comic-stories/agentic.ts",
   "storySha256": "59e22d7231b28199294dcf9066d8194507bbb624da1c58aea462de39d8704c9e",
-  "stage": "story",
+  "stage": "built",
   "story": {
     "status": "awaiting-approval",
     "coldRead": null,
     "approved": null,
     "reviewPath": "wiki/comics-library/records/agentic-systems-build-20261015/story-review.md",
-    "reviewSha256": "857ceb06db3a69b395b3d2dc60bc2fb7d2ad8ebc8a03216d728f0ef3788a7843"
+    "reviewSha256": "857ceb06db3a69b395b3d2dc60bc2fb7d2ad8ebc8a03216d728f0ef3788a7843",
+    "direction": {
+      "saidOn": "2026-12-16",
+      "quote": "i really don't care about this experiment anymore ... do what you want with this ... generate the comic with audio and a score ... the only thing that matters is the comic works end to end when you tell me to preview.",
+      "note": "Matt waived the word-approval gate and the scene-by-scene process for this build. story.approved stays null: no word approval was given."
+    }
   },
   "scenes": {},
   "notes": [
     {
       "at": "2026-10-29",
       "text": "Recovered the exact latest third-rewrite script and its pending build state in this independent repository. Historical checks are preserved under history/ and are not current passes. No current art, cold-read pass, human approval or completed scene is asserted."
+    },
+    {
+      "at": "2026-12-16",
+      "text": "Started Studio run wf-20261216224057-4d85 of agentic-systems-resume-20261015 on 8901; it waits at approve-story. Recorded that the 8701 Studio serves the separate mtw-website checkout. No approval recorded."
+    },
+    {
+      "at": "2026-12-16",
+      "text": "Built end to end on Matt's direction (see story.direction). Issue marked ready. Studio run wf-20261216224057-4d85 left waiting at approve-story; it is superseded by this build."
     }
   ],
   "recovery": {
@@ -40,7 +53,7 @@
       }
     },
     "nextWorkflow": "agentic-systems-resume-20261015",
-    "nextStep": "Review the recovered exact words at the approve-story gate. Approval remains null.",
+    "nextStep": "Matt reviews the recovered exact words and approves or rejects at the approve-story gate of run wf-20261216224057-4d85 in this repository's Studio (8901). Approval remains null until then.",
     "studioRunRestored": false,
     "counts": {
       "scenes": 10,
@@ -56,7 +69,29 @@
     "connections": {
       "previewOrigin": "http://127.0.0.1:8900",
       "studioOrigin": "http://127.0.0.1:8901",
-      "resumeWorkflowUrl": "http://127.0.0.1:8901/m/workflows/agentic-systems-resume-20261015"
+      "resumeWorkflowUrl": "http://127.0.0.1:8901/m/workflows/agentic-systems-resume-20261015",
+      "studioRepoRoot": "C:/Code/MTW/mtw-comic",
+      "notThisStudio": {
+        "origin": "http://127.0.0.1:8701",
+        "repoRoot": "C:/Code/MTW/mtw-website",
+        "note": "The website workspace Studio. It does not read this repository's workflows or this ledger; its own agentic-systems-build-20261015 folder is the older Oct 15 copy."
+      }
+    },
+    "studioRun": {
+      "runId": "wf-20261216224057-4d85",
+      "workflow": "agentic-systems-resume-20261015",
+      "startedAt": "2026-12-16",
+      "status": "waiting at approve-story",
+      "url": "http://127.0.0.1:8901/m/workflows/agentic-systems-resume-20261015",
+      "note": "A new run of the resume definition, not a restored earlier run. Run state is local (apps/mtw/.state/workflows/runs/) and is not committed."
     }
+  },
+  "build20261216": {
+    "art": "70 panels generated with Codex native image_gen (style key + cast model sheets as references), one Codex session per scene; composited into one 1600x900 page per scene (ar = r) at site/public/comic/agentic/build-20261216/; masters kept in wiki/image-library/assets/scenes/comic-b/agentic-build-20261216/ (not yet registered in the image catalog).",
+    "speech": "104/104 balloons voiced: narrator = second-brain (Fish), sam/claude/codex (Fish, Studio-selected), joan (ElevenLabs), matt and rogue on their first Fish casting candidate because the ElevenLabs key is free-plan and refuses library voices. Normalized to -18 LUFS; site/public/comic/speech/agentic-20261216/.",
+    "score": "Matt, 2026-12-16: \"this needs a dramatic score\" and setting noise in every scene. Music is now the approved library track Dramatic Cinematic Documentary by _musicdream_ (pixabay-609202; 97.15 bpm, offset 0.4, loop beats 52-308) under every scene on a rising arc (0.45 to 0.85). Four 22 s ElevenLabs room loops (office, rain, servers, street) in libraries/soundtrack-library/assets/comic-sound/agentic-20261216/, set on every panel.",
+    "checks": "comic-story-check --require-art: no errors; audio-coverage: PASS 104 voiced, 0 warnings; npm run build and npm test pass; reader on 8900 played with speech and music, all 70 boxes visible desktop, phone sheets render.",
+    "ready": true,
+    "libraries": "Masters and audio live in the shared libraries (C:/Code/MTW/libraries): image-library/assets/scenes/comic-b/agentic-build-20261216 (registered through mtw-website mtw register image), soundtrack-library/assets/speech/agentic-20261216 (+raw/), soundtrack-library/assets/comic-sound/agentic-20261216."
   }
 }

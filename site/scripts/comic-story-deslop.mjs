@@ -72,9 +72,12 @@ for (const [selector, property] of [['cs-page', 'background'], ['cs-gutters', 'b
   const rule = css.match(new RegExp('\\.' + selector + '\\s*\\{([^}]*)\\}'));
   if (!rule || !new RegExp('(?:^|;)\\s*' + property + ':\\s*var\\(--cs-separator\\)\\s*(?:;|$)').test(rule[1])) fail('separator', `${selector} ${property} must use --cs-separator`);
 }
-const beatCss = read('src/styles/beat-comic.css').replace(/\/\*[\s\S]*?\*\//g, '');
-if (!/\.rl-ink rect\s*{[^}]*stroke:\s*var\(--teal\)/.test(beatCss)) fail('separator', 'Beat Comic panel frames must use brand teal');
-if (!/\.rl-link:focus-visible\s*{[^}]*outline:\s*2px solid var\(--teal\)/.test(beatCss)) fail('separator', 'Beat Comic panel focus must use brand teal');
+// The Beat Comic stylesheet belongs to the website checkout; this comic repository does not ship it.
+if (existsSync(join(site, 'src/styles/beat-comic.css'))) {
+  const beatCss = read('src/styles/beat-comic.css').replace(/\/\*[\s\S]*?\*\//g, '');
+  if (!/\.rl-ink rect\s*{[^}]*stroke:\s*var\(--teal\)/.test(beatCss)) fail('separator', 'Beat Comic panel frames must use brand teal');
+  if (!/\.rl-link:focus-visible\s*{[^}]*outline:\s*2px solid var\(--teal\)/.test(beatCss)) fail('separator', 'Beat Comic panel focus must use brand teal');
+}
 const palette = new Set([...Object.values(pc.palette || {}), P.separator, P.paper, P.printedPaper, pc.ground, bsCfg.caption && bsCfg.caption.fill, '#050607', '#0f171a', '#4d5a5d', '#aab4b5', '#7e8a8c', '#123d3b', '#ddd5bf', '#071312f0', '#808080', '#101a1f', '#e8db1d'].filter(Boolean).map((c) => c.toLowerCase()));
 const hexes = [...new Set((css.match(/#[0-9a-f]{3,8}\b/gi) || []).map((h) => h.toLowerCase()))].filter((h) => !palette.has(h));
 if (hexes.length) fail('palette', `comic-story.css uses colours outside the palette: ${hexes.join(' ')}`); else ok('palette', 'every colour in comic-story.css is on the palette');

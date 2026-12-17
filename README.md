@@ -14,7 +14,7 @@ npm --prefix apps/mtw ci
 npm run dev
 ```
 
-The launcher starts the comic reader at http://127.0.0.1:8900/ and Comic Studio at http://127.0.0.1:8901/. `npm run all` and `npm run studio` use the same foreground launcher. Ctrl+C stops only children that launcher started. Matching services already running from this repository are reused; a foreign service on either fixed port stops startup with an error.
+The launcher starts the comic reader at http://127.0.0.1:8900/ and Comic Studio at http://127.0.0.1:8901/. `npm run all` and `npm run studio` use the same foreground launcher. Ctrl+C stops only children that launcher started. Matching services already running from this repository are reused; a foreign service on either fixed port stops startup with an error. The MTW website workspace runs its own, separate Studio on http://127.0.0.1:8701/ from `C:/Code/MTW/mtw-website`; it reads that checkout's `wiki/workflows` and ledgers, so this repository's comic workflows, runs and approvals appear only on 8901. Check `/api/health`: its `repoRoot` names the checkout a Studio serves.
 
 In VS Code, the **Comics: Studio + reader** Run and Debug configuration uses the same launcher and opens Studio once both services are ready. `npm run reader` runs the reader alone, including for Studio's Start Preview action.
 
@@ -38,7 +38,7 @@ The active Agentic Systems source is the recovered Oct15 third rewrite: **10 sce
 
 Its restored build ledger and exact-word review are in `wiki/comics-library/records/agentic-systems-build-20261015/`. The story approval and cold-read result are still null, and no scene is marked complete. The earlier state, mismatched review and first-scene gate are preserved under `history/` as historical evidence.
 
-In Studio, use the [**Resume issue 2 — recovered new comic** workflow](http://127.0.0.1:8901/m/workflows/agentic-systems-resume-20261015). It starts at the pending human story-review gate, then uses Codex for the remaining scene and check procedures before final acceptance. This is a resumable definition, not a fabricated earlier Studio run. Codex uses its native imagegen tool and this repository's comic helpers; the optional legacy Claude DSL and its unshipped nested CLI image backend are not required. See [the build protocol](scripts/comics/README.md).
+In Studio, use the [**Resume issue 2 — recovered new comic** workflow](http://127.0.0.1:8901/m/workflows/agentic-systems-resume-20261015). A live run, `wf-20261216224057-4d85`, was started on 2026-12-16 and waits at that gate for Matt's approval; approve or reject there. It starts at the pending human story-review gate, then uses Codex for the remaining scene and check procedures before final acceptance. This is a resumable definition, not a fabricated earlier Studio run. Codex uses its native imagegen tool and this repository's comic helpers; the optional legacy Claude DSL and its unshipped nested CLI image backend are not required. See [the build protocol](scripts/comics/README.md).
 
 Music retains its source licence and attribution in `wiki/soundtrack-library/sources.json`; the player displays its credit. Fonts retain their bundled licence notices. Third-party style reference scans and the consulting website’s private history are not bundled. Optional generation uses your own provider credentials from environment variables and requires explicit authorization.
 

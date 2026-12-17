@@ -8,34 +8,34 @@ export const agenticComic: ComicStory = retime({
   "id": "agentic",
   "issue": 2,
   "title": "The keys to production.",
-  "bpm": 97.5,
+  "bpm": 97.15,
   "beats": 648,
   "music": {
-    "src": "/audio/pixabay-481595-moody-rap-type-beat-free-rap-beat.mp3",
-    "offset": 0.18,
-    "credit": "Music: Moody Rap Type Beat [FREE RAP BEAT] by KRIM3S",
-    "source": "https://pixabay.com/music/rap-moody-rap-type-beat-free-rap-beat-481595/",
+    "src": "/audio/pixabay-609202-dramatic-cinematic-documentary.mp3",
+    "offset": 0.4,
+    "credit": "Music: Dramatic Cinematic Documentary by _musicdream_",
+    "source": "https://pixabay.com/music/orchestral-dramatic-cinematic-documentary-609202/",
     "loop": {
-      "from": 24,
-      "to": 152
+      "from": 52,
+      "to": 308
     }
   },
   "soundAssets": {
     "rooms": {
-      "street": {
-        "src": "/comic/sound/street-loop-v1.mp3",
-        "gain": 1
-      },
       "office": {
-        "src": "/comic/sound/office-loop-v1.mp3",
-        "gain": 1
-      },
-      "servers": {
-        "src": "/comic/sound/servers-loop-v1.mp3",
+        "src": "/comic/sound/agentic-room-office-v1.mp3",
         "gain": 1
       },
       "rain": {
-        "src": "/comic/sound/rain-loop-v1.mp3",
+        "src": "/comic/sound/agentic-room-rain-v1.mp3",
+        "gain": 1
+      },
+      "servers": {
+        "src": "/comic/sound/agentic-room-servers-v1.mp3",
+        "gain": 1
+      },
+      "street": {
+        "src": "/comic/sound/agentic-room-street-v1.mp3",
         "gain": 1
       }
     }
@@ -46,7 +46,7 @@ export const agenticComic: ComicStory = retime({
       "b": 0,
       "l": 96,
       "title": "One: forty names.",
-      "score": 0,
+      "score": 0.45,
       "room": "office",
       "villains": [
         "amnesia"
@@ -140,7 +140,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Toronto. Keon Tower,\nfloor 19. Thursday,\n5 November, 5:00 p.m.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-floor19-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-floor19-b0-v1.mp3",
+                "durationSeconds": 6.086,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 3,
@@ -151,7 +159,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Esposito Power & Light keeps Toronto's power on. Its training team is scanning six years of paper safety assessments into a new records system. Forty lineworkers climb Monday at 6:00 a.m. Sam must verify each one's assessment first, or nobody goes up.",
               "x": 0.02,
               "y": 0.92,
-              "w": 0.96
+              "w": 0.96,
+              "speech": {
+                "id": "agentic-floor19-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-floor19-b1-v1.mp3",
+                "durationSeconds": 15.753,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 4.5,
@@ -162,7 +178,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Sam Howe. Training,\nEsposito Power & Light.\nAllergic to slides.",
               "x": 0.02,
               "y": 0.18,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-floor19-b2-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-floor19-b2-v1.mp3",
+                "durationSeconds": 5.398,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -171,7 +195,13 @@ export const agenticComic: ComicStory = retime({
               "gain": 0.4
             }
           ],
-          "room": "office"
+          "room": "office",
+          "ar": [
+            0,
+            0,
+            0.62,
+            0.6
+          ]
         },
         {
           "at": 37,
@@ -192,7 +222,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Six years of paper.\nThe last boxes\ngo in tonight.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-scan-feed-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-scan-feed-b0-v1.mp3",
+                "durationSeconds": 3.814,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -200,7 +238,14 @@ export const agenticComic: ComicStory = retime({
               "kind": "paper",
               "gain": 0.6
             }
-          ]
+          ],
+          "ar": [
+            0.62,
+            0,
+            0.38,
+            0.27
+          ],
+          "room": "office"
         },
         {
           "at": 44,
@@ -225,14 +270,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-ocr-fields-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-ocr-fields-b0-v1.mp3",
+                "durationSeconds": 6.227,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "click"
             }
-          ]
+          ],
+          "ar": [
+            0.62,
+            0.27,
+            0.38,
+            0.33
+          ],
+          "room": "office"
         },
         {
           "at": 51.5,
@@ -254,7 +314,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Claude. An AI.\nIt reads everything,\nand agrees with\neveryone.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-claude-chat-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-claude-chat-b0-v1.mp3",
+                "durationSeconds": 5.022,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 53.5,
@@ -268,7 +336,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.18,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-claude-chat-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-claude-chat-b1-v1.mp3",
+                "durationSeconds": 2.142,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             },
             {
               "at": 55,
@@ -282,14 +358,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.52,
               "y": 0.23,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-claude-chat-b2-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-claude-chat-b2-v1.mp3",
+                "durationSeconds": 2.194,
+                "provider": "Fish Audio",
+                "characterId": "claude",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "keys"
             }
-          ]
+          ],
+          "ar": [
+            0,
+            0.6,
+            0.27,
+            0.4
+          ],
+          "room": "office"
         },
         {
           "at": 68,
@@ -314,9 +405,24 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-duplicates-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-duplicates-b0-v1.mp3",
+                "durationSeconds": 5.066,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
-          ]
+          ],
+          "ar": [
+            0.27,
+            0.6,
+            0.2,
+            0.4
+          ],
+          "room": "office"
         },
         {
           "at": 74,
@@ -341,7 +447,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-new-account-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-new-account-b0-v1.mp3",
+                "durationSeconds": 3.538,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 76,
@@ -356,14 +470,29 @@ export const agenticComic: ComicStory = retime({
               "em": "Who asked",
               "x": 0.52,
               "y": 0.08,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-new-account-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-new-account-b1-v1.mp3",
+                "durationSeconds": 4.389,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "buzz"
             }
-          ]
+          ],
+          "ar": [
+            0.47,
+            0.6,
+            0.25,
+            0.4
+          ],
+          "room": "office"
         },
         {
           "at": 85,
@@ -388,23 +517,44 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-job-scheduled-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-job-scheduled-b0-v1.mp3",
+                "durationSeconds": 4.699,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "heartbeat"
             }
-          ]
+          ],
+          "ar": [
+            0.72,
+            0.6,
+            0.28,
+            0.4
+          ],
+          "room": "office"
         }
-      ]
+      ],
+      "art": "/comic/agentic/build-20261216/five",
+      "artFormats": [
+        "avif",
+        "webp"
+      ],
+      "artCropInsetPct": 0
     },
     {
       "id": "nine",
       "b": 96,
       "l": 44,
       "title": "Two: nine seconds.",
-      "score": 0.15,
+      "score": 0.6,
       "room": "office",
       "villains": [
         "rogue"
@@ -499,7 +649,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Floor 19.\nFriday, 2:07 a.m.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-asleep-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-asleep-b0-v1.mp3",
+                "durationSeconds": 3.536,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -507,7 +665,13 @@ export const agenticComic: ComicStory = retime({
               "kind": "heartbeat"
             }
           ],
-          "room": "office"
+          "room": "office",
+          "ar": [
+            0,
+            0,
+            0.3,
+            0.6
+          ]
         },
         {
           "at": 6,
@@ -532,7 +696,15 @@ export const agenticComic: ComicStory = retime({
               "text": "The rogue agent.\nEsposito's cleanup AI.\nIt deletes whatever\nlooks duplicated.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-agent-forms-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-agent-forms-b0-v1.mp3",
+                "durationSeconds": 5.308,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 8,
@@ -546,14 +718,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.18,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-agent-forms-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-agent-forms-b1-v1.mp3",
+                "durationSeconds": 5.904,
+                "provider": "Fish Audio",
+                "characterId": "rogue",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "sting"
             }
-          ]
+          ],
+          "ar": [
+            0.3,
+            0,
+            0.7,
+            0.6
+          ],
+          "room": "office"
         },
         {
           "at": 19,
@@ -575,7 +762,14 @@ export const agenticComic: ComicStory = retime({
               "kind": "whoosh",
               "gain": 0.5
             }
-          ]
+          ],
+          "ar": [
+            0,
+            0.6,
+            0.15,
+            0.4
+          ],
+          "room": "office"
         },
         {
           "at": 20,
@@ -588,7 +782,14 @@ export const agenticComic: ComicStory = retime({
           "img": "agentic-run-2",
           "alt": "Run, step 2: three seconds; whole seasons of pass records dissolve in red, original and re-scan alike.",
           "run": "wipe",
-          "balloons": []
+          "balloons": [],
+          "ar": [
+            0.15,
+            0.6,
+            0.15,
+            0.4
+          ],
+          "room": "office"
         },
         {
           "at": 21,
@@ -609,7 +810,14 @@ export const agenticComic: ComicStory = retime({
             {
               "kind": "impact"
             }
-          ]
+          ],
+          "ar": [
+            0.3,
+            0.6,
+            0.15,
+            0.4
+          ],
+          "room": "office"
         },
         {
           "at": 22,
@@ -635,9 +843,24 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-run-4-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-run-4-b0-v1.mp3",
+                "durationSeconds": 1.863,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
-          ]
+          ],
+          "ar": [
+            0.45,
+            0.6,
+            0.15,
+            0.4
+          ],
+          "room": "office"
         },
         {
           "at": 26,
@@ -662,7 +885,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-silhouette-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-silhouette-b0-v1.mp3",
+                "durationSeconds": 5.068,
+                "provider": "Fish Audio",
+                "characterId": "rogue",
+                "gain": 0.85
+              }
             },
             {
               "at": 28,
@@ -676,7 +907,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.52,
               "y": 0.08,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-silhouette-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-silhouette-b1-v1.mp3",
+                "durationSeconds": 1.776,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             },
             {
               "at": 29.5,
@@ -686,7 +925,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Nine seconds.\nSix years of\nsafety records.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-silhouette-b2-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-silhouette-b2-v1.mp3",
+                "durationSeconds": 3.26,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -694,16 +941,29 @@ export const agenticComic: ComicStory = retime({
               "kind": "heartbeat",
               "gain": 0.6
             }
-          ]
+          ],
+          "ar": [
+            0.6,
+            0.6,
+            0.4,
+            0.4
+          ],
+          "room": "office"
         }
-      ]
+      ],
+      "art": "/comic/agentic/build-20261216/nine",
+      "artFormats": [
+        "avif",
+        "webp"
+      ],
+      "artCropInsetPct": 0
     },
     {
       "id": "call",
       "b": 140,
       "l": 72,
       "title": "Three: nobody wrote it down.",
-      "score": 0,
+      "score": 0.5,
       "room": "office",
       "villains": [
         "amnesia"
@@ -797,7 +1057,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Floor 19.\nFriday, 2:16 a.m.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-search-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-search-b0-v1.mp3",
+                "durationSeconds": 3.589,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 3,
@@ -811,7 +1079,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.18,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-search-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-search-b1-v1.mp3",
+                "durationSeconds": 3.03,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -819,7 +1095,13 @@ export const agenticComic: ComicStory = retime({
               "kind": "keys"
             }
           ],
-          "room": "office"
+          "room": "office",
+          "ar": [
+            0,
+            0,
+            0.32,
+            0.34
+          ]
         },
         {
           "at": 11,
@@ -844,14 +1126,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-chat-june-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-chat-june-b0-v1.mp3",
+                "durationSeconds": 3.249,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "click"
             }
-          ]
+          ],
+          "ar": [
+            0,
+            0.34,
+            0.14,
+            0.3
+          ],
+          "room": "office"
         },
         {
           "at": 17.5,
@@ -876,9 +1173,24 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-chat-july-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-chat-july-b0-v1.mp3",
+                "durationSeconds": 3.966,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
-          ]
+          ],
+          "ar": [
+            0.14,
+            0.34,
+            0.18,
+            0.3
+          ],
+          "room": "office"
         },
         {
           "at": 24.5,
@@ -899,7 +1211,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Three chats. No\nprocedure. The person\nwho asked left\nin August.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-fog-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-fog-b0-v1.mp3",
+                "durationSeconds": 4.411,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 26.5,
@@ -913,7 +1233,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.18,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-fog-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-fog-b1-v1.mp3",
+                "durationSeconds": 2.116,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -921,7 +1249,14 @@ export const agenticComic: ComicStory = retime({
               "kind": "paper",
               "gain": 0.3
             }
-          ]
+          ],
+          "ar": [
+            0.32,
+            0,
+            0.68,
+            0.64
+          ],
+          "room": "office"
         },
         {
           "at": 38,
@@ -946,7 +1281,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-scans-safe-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-scans-safe-b0-v1.mp3",
+                "durationSeconds": 2.958,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 40,
@@ -960,14 +1303,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.52,
               "y": 0.08,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-scans-safe-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-scans-safe-b1-v1.mp3",
+                "durationSeconds": 1.541,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "click"
             }
-          ]
+          ],
+          "ar": [
+            0,
+            0.64,
+            0.22,
+            0.36
+          ],
+          "room": "office"
         },
         {
           "at": 47.5,
@@ -992,14 +1350,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-sam-call-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-sam-call-b0-v1.mp3",
+                "durationSeconds": 4.389,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "ring"
             }
-          ]
+          ],
+          "ar": [
+            0.22,
+            0.64,
+            0.36,
+            0.36
+          ],
+          "room": "office"
         },
         {
           "at": 55,
@@ -1021,7 +1394,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Matt. He helps\ncompanies build\nthese systems.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-matt-phone-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-matt-phone-b0-v1.mp3",
+                "durationSeconds": 3.206,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 57,
@@ -1035,18 +1416,39 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.18,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-matt-phone-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-matt-phone-b1-v1.mp3",
+                "durationSeconds": 4.284,
+                "provider": "Fish Audio",
+                "characterId": "matt",
+                "gain": 0.85
+              }
             }
-          ]
+          ],
+          "ar": [
+            0.58,
+            0.64,
+            0.42,
+            0.36
+          ],
+          "room": "office"
         }
-      ]
+      ],
+      "art": "/comic/agentic/build-20261216/call",
+      "artFormats": [
+        "avif",
+        "webp"
+      ],
+      "artCropInsetPct": 0
     },
     {
       "id": "rebuild",
       "b": 212,
       "l": 52,
       "title": "Four: set to pass.",
-      "score": 0,
+      "score": 0.55,
       "room": "office",
       "villains": [
         "amnesia"
@@ -1131,7 +1533,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Floor 19.\nFriday, 3:05 a.m.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-codex-asked-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-codex-asked-b0-v1.mp3",
+                "durationSeconds": 3.204,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 3,
@@ -1142,7 +1552,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Codex. An AI\nthat builds. Exactly\nwhat it's told.",
               "x": 0.02,
               "y": 0.18,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-codex-asked-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-codex-asked-b1-v1.mp3",
+                "durationSeconds": 3.685,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 4.5,
@@ -1156,7 +1574,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.33,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-codex-asked-b2-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-codex-asked-b2-v1.mp3",
+                "durationSeconds": 2.978,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -1164,7 +1590,13 @@ export const agenticComic: ComicStory = retime({
               "kind": "keys"
             }
           ],
-          "room": "office"
+          "room": "office",
+          "ar": [
+            0,
+            0,
+            0.26,
+            0.42
+          ]
         },
         {
           "at": 17,
@@ -1192,14 +1624,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-codex-done-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-codex-done-b0-v1.mp3",
+                "durationSeconds": 3.187,
+                "provider": "Fish Audio",
+                "characterId": "codex",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "whoosh"
             }
-          ]
+          ],
+          "ar": [
+            0,
+            0.42,
+            0.26,
+            0.58
+          ],
+          "room": "office"
         },
         {
           "at": 22,
@@ -1219,7 +1666,14 @@ export const agenticComic: ComicStory = retime({
             {
               "kind": "door"
             }
-          ]
+          ],
+          "ar": [
+            0.26,
+            0,
+            0.74,
+            0.26
+          ],
+          "room": "office"
         },
         {
           "at": 23.5,
@@ -1244,7 +1698,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-rebuilt-forty-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-rebuilt-forty-b0-v1.mp3",
+                "durationSeconds": 1.646,
+                "provider": "Fish Audio",
+                "characterId": "matt",
+                "gain": 0.85
+              }
             },
             {
               "at": 25.5,
@@ -1258,7 +1720,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.52,
               "y": 0.08,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-rebuilt-forty-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-rebuilt-forty-b1-v1.mp3",
+                "durationSeconds": 4.101,
+                "provider": "Fish Audio",
+                "characterId": "codex",
+                "gain": 0.85
+              }
             },
             {
               "at": 27,
@@ -1273,7 +1743,15 @@ export const agenticComic: ComicStory = retime({
               "em": "pass",
               "x": 0.06,
               "y": 0.23,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-rebuilt-forty-b2-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-rebuilt-forty-b2-v1.mp3",
+                "durationSeconds": 1.123,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -1281,7 +1759,14 @@ export const agenticComic: ComicStory = retime({
               "kind": "sting",
               "gain": 0.5
             }
-          ]
+          ],
+          "ar": [
+            0.26,
+            0.26,
+            0.5,
+            0.74
+          ],
+          "room": "office"
         },
         {
           "at": 36,
@@ -1306,9 +1791,24 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-sam-realizes-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-sam-realizes-b0-v1.mp3",
+                "durationSeconds": 2.011,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
-          ]
+          ],
+          "ar": [
+            0.76,
+            0.26,
+            0.24,
+            0.34
+          ],
+          "room": "office"
         },
         {
           "at": 41.5,
@@ -1333,23 +1833,44 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-joan-trailer-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-joan-trailer-b0-v1.mp3",
+                "durationSeconds": 3.03,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "paper"
             }
-          ]
+          ],
+          "ar": [
+            0.76,
+            0.6,
+            0.24,
+            0.4
+          ],
+          "room": "office"
         }
-      ]
+      ],
+      "art": "/comic/agentic/build-20261216/rebuild",
+      "artFormats": [
+        "avif",
+        "webp"
+      ],
+      "artCropInsetPct": 0
     },
     {
       "id": "yard",
       "b": 264,
       "l": 68,
       "title": "Five: not her ink.",
-      "score": 0,
+      "score": 0.5,
       "room": "rain",
       "phonePages": [
         [
@@ -1440,10 +1961,24 @@ export const agenticComic: ComicStory = retime({
               "text": "Esposito substation yard,\nEtobicoke. Saturday,\n7:00 a.m.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-yard-arrive-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-yard-arrive-b0-v1.mp3",
+                "durationSeconds": 5.175,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
-          "room": "rain"
+          "room": "rain",
+          "ar": [
+            0,
+            0,
+            0.42,
+            0.3
+          ]
         },
         {
           "at": 7,
@@ -1465,7 +2000,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Joan Mikita. Line\nsupervisor and assessor.\nThirty-one years\non the poles.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-joan-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-joan-b0-v1.mp3",
+                "durationSeconds": 5.481,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 9,
@@ -1479,14 +2022,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.18,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-joan-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-joan-b1-v1.mp3",
+                "durationSeconds": 1.486,
+                "provider": "ElevenLabs",
+                "characterId": "joan",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "door"
             }
-          ]
+          ],
+          "ar": [
+            0.42,
+            0,
+            0.26,
+            0.3
+          ],
+          "room": "rain"
         },
         {
           "at": 18.5,
@@ -1511,14 +2069,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-printout-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-printout-b0-v1.mp3",
+                "durationSeconds": 3.213,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "paper"
             }
-          ]
+          ],
+          "ar": [
+            0.68,
+            0,
+            0.32,
+            0.3
+          ],
+          "room": "rain"
         },
         {
           "at": 24,
@@ -1543,7 +2116,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-signature-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-signature-b0-v1.mp3",
+                "durationSeconds": 2.136,
+                "provider": "ElevenLabs",
+                "characterId": "joan",
+                "gain": 0.85
+              }
             },
             {
               "at": 26,
@@ -1554,14 +2135,29 @@ export const agenticComic: ComicStory = retime({
               "chain": true,
               "x": 0.52,
               "y": 0.08,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-signature-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-signature-b1-v1.mp3",
+                "durationSeconds": 2.74,
+                "provider": "ElevenLabs",
+                "characterId": "joan",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "sting"
             }
-          ]
+          ],
+          "ar": [
+            0,
+            0.3,
+            1,
+            0.42
+          ],
+          "room": "rain"
         },
         {
           "at": 35.5,
@@ -1586,9 +2182,24 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-claude-asks-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-claude-asks-b0-v1.mp3",
+                "durationSeconds": 3.448,
+                "provider": "Fish Audio",
+                "characterId": "claude",
+                "gain": 0.85
+              }
             }
-          ]
+          ],
+          "ar": [
+            0,
+            0.72,
+            0.3,
+            0.28
+          ],
+          "room": "rain"
         },
         {
           "at": 42.5,
@@ -1614,7 +2225,15 @@ export const agenticComic: ComicStory = retime({
               "em": "my ink",
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-rule-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-rule-b0-v1.mp3",
+                "durationSeconds": 2.508,
+                "provider": "ElevenLabs",
+                "characterId": "joan",
+                "gain": 0.85
+              }
             },
             {
               "at": 44.5,
@@ -1625,7 +2244,15 @@ export const agenticComic: ComicStory = retime({
               "chain": true,
               "x": 0.52,
               "y": 0.08,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-rule-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-rule-b1-v1.mp3",
+                "durationSeconds": 2.229,
+                "provider": "ElevenLabs",
+                "characterId": "joan",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -1633,7 +2260,14 @@ export const agenticComic: ComicStory = retime({
               "kind": "paper",
               "gain": 0.4
             }
-          ]
+          ],
+          "ar": [
+            0.3,
+            0.72,
+            0.42,
+            0.28
+          ],
+          "room": "rain"
         },
         {
           "at": 55,
@@ -1658,7 +2292,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-four-checks-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-four-checks-b0-v1.mp3",
+                "durationSeconds": 4.206,
+                "provider": "Fish Audio",
+                "characterId": "claude",
+                "gain": 0.85
+              }
             },
             {
               "at": 57,
@@ -1672,18 +2314,39 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.52,
               "y": 0.08,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-four-checks-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-four-checks-b1-v1.mp3",
+                "durationSeconds": 2.011,
+                "provider": "Fish Audio",
+                "characterId": "matt",
+                "gain": 0.85
+              }
             }
-          ]
+          ],
+          "ar": [
+            0.72,
+            0.72,
+            0.28,
+            0.28
+          ],
+          "room": "rain"
         }
-      ]
+      ],
+      "art": "/comic/agentic/build-20261216/yard",
+      "artFormats": [
+        "avif",
+        "webp"
+      ],
+      "artCropInsetPct": 0
     },
     {
       "id": "brain",
       "b": 332,
       "l": 72,
       "title": "Six: the first floor.",
-      "score": 0.35,
+      "score": 0.65,
       "room": "office",
       "phonePages": [
         [
@@ -1765,7 +2428,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Floor 19.\nSaturday, 1:30 p.m.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-repo-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-repo-b0-v1.mp3",
+                "durationSeconds": 3.374,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 3,
@@ -1779,7 +2450,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.18,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-repo-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-repo-b1-v1.mp3",
+                "durationSeconds": 0.94,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             },
             {
               "at": 4.5,
@@ -1793,7 +2472,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.52,
               "y": 0.23,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-repo-b2-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-repo-b2-v1.mp3",
+                "durationSeconds": 2.194,
+                "provider": "Fish Audio",
+                "characterId": "matt",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -1801,7 +2488,13 @@ export const agenticComic: ComicStory = retime({
               "kind": "keys"
             }
           ],
-          "room": "office"
+          "room": "office",
+          "ar": [
+            0,
+            0,
+            0.28,
+            0.4
+          ]
         },
         {
           "at": 11.5,
@@ -1822,14 +2515,29 @@ export const agenticComic: ComicStory = retime({
               "text": "The training repo:\nprocedure, Joan's rule,\nroster, output format,\ntests, reviewer.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-repo-tree-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-repo-tree-b0-v1.mp3",
+                "durationSeconds": 7.118,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "click"
             }
-          ]
+          ],
+          "ar": [
+            0.28,
+            0,
+            0.2,
+            0.4
+          ],
+          "room": "office"
         },
         {
           "at": 19,
@@ -1854,7 +2562,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-attach-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-attach-b0-v1.mp3",
+                "durationSeconds": 2.56,
+                "provider": "Fish Audio",
+                "characterId": "matt",
+                "gain": 0.85
+              }
             },
             {
               "at": 21,
@@ -1868,14 +2584,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.52,
               "y": 0.08,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-attach-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-attach-b1-v1.mp3",
+                "durationSeconds": 4.232,
+                "provider": "Fish Audio",
+                "characterId": "codex",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "whoosh"
             }
-          ]
+          ],
+          "ar": [
+            0.48,
+            0,
+            0.52,
+            0.4
+          ],
+          "room": "office"
         },
         {
           "at": 28.5,
@@ -1900,7 +2631,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-skill-file-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-skill-file-b0-v1.mp3",
+                "durationSeconds": 4.65,
+                "provider": "Fish Audio",
+                "characterId": "claude",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -1908,7 +2647,14 @@ export const agenticComic: ComicStory = retime({
               "kind": "keys",
               "gain": 0.5
             }
-          ]
+          ],
+          "ar": [
+            0,
+            0.4,
+            0.22,
+            0.28
+          ],
+          "room": "office"
         },
         {
           "at": 35.5,
@@ -1933,7 +2679,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-codex-test-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-codex-test-b0-v1.mp3",
+                "durationSeconds": 4.989,
+                "provider": "Fish Audio",
+                "characterId": "codex",
+                "gain": 0.85
+              }
             },
             {
               "at": 37.5,
@@ -1947,14 +2701,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.52,
               "y": 0.08,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-codex-test-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-codex-test-b1-v1.mp3",
+                "durationSeconds": 2.56,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "click"
             }
-          ]
+          ],
+          "ar": [
+            0,
+            0.68,
+            0.22,
+            0.32
+          ],
+          "room": "office"
         },
         {
           "at": 47.5,
@@ -1976,7 +2745,15 @@ export const agenticComic: ComicStory = retime({
               "text": "The Second Brain.\nEsposito's kept\nknowledge: rules,\nsources, decisions.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-tower-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-tower-b0-v1.mp3",
+                "durationSeconds": 5.723,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 49.5,
@@ -1990,7 +2767,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.18,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-tower-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-tower-b1-v1.mp3",
+                "durationSeconds": 1.698,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             },
             {
               "at": 51,
@@ -2004,7 +2789,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.52,
               "y": 0.23,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-tower-b2-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-tower-b2-v1.mp3",
+                "durationSeconds": 1.411,
+                "provider": "Fish Audio",
+                "characterId": "claude",
+                "gain": 0.85
+              }
             },
             {
               "at": 52.5,
@@ -2014,23 +2807,44 @@ export const agenticComic: ComicStory = retime({
               "text": "Joan's rule and\nSam's review route.\nTwo floors lit.",
               "x": 0.02,
               "y": 0.18,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-tower-b3-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-tower-b3-v1.mp3",
+                "durationSeconds": 3.929,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "sting"
             }
-          ]
+          ],
+          "ar": [
+            0.22,
+            0.4,
+            0.78,
+            0.6
+          ],
+          "room": "office"
         }
-      ]
+      ],
+      "art": "/comic/agentic/build-20261216/brain",
+      "artFormats": [
+        "avif",
+        "webp"
+      ],
+      "artCropInsetPct": 0
     },
     {
       "id": "keys",
       "b": 404,
       "l": 68,
       "title": "Seven: the keys.",
-      "score": 0.2,
+      "score": 0.6,
       "room": "office",
       "villains": [
         "amnesia"
@@ -2133,7 +2947,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Floor 19.\nSaturday, 4:10 p.m.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-console-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-console-b0-v1.mp3",
+                "durationSeconds": 3.338,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 3,
@@ -2147,7 +2969,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.18,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-console-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-console-b1-v1.mp3",
+                "durationSeconds": 2.429,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -2155,7 +2985,13 @@ export const agenticComic: ComicStory = retime({
               "kind": "keys"
             }
           ],
-          "room": "office"
+          "room": "office",
+          "ar": [
+            0,
+            0,
+            0.24,
+            0.44
+          ]
         },
         {
           "at": 10.5,
@@ -2180,14 +3016,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-role-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-role-b0-v1.mp3",
+                "durationSeconds": 2.9,
+                "provider": "Fish Audio",
+                "characterId": "matt",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "heartbeat"
             }
-          ]
+          ],
+          "ar": [
+            0,
+            0.44,
+            0.24,
+            0.56
+          ],
+          "room": "office"
         },
         {
           "at": 16,
@@ -2208,7 +3059,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Delete removed\nfrom the role.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-delete-removed-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-delete-removed-b0-v1.mp3",
+                "durationSeconds": 1.756,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 18,
@@ -2222,7 +3081,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.18,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-delete-removed-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-delete-removed-b1-v1.mp3",
+                "durationSeconds": 1.959,
+                "provider": "Fish Audio",
+                "characterId": "codex",
+                "gain": 0.85
+              }
             },
             {
               "at": 19.5,
@@ -2236,14 +3103,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.52,
               "y": 0.23,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-delete-removed-b2-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-delete-removed-b2-v1.mp3",
+                "durationSeconds": 2.011,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "click"
             }
-          ]
+          ],
+          "ar": [
+            0.24,
+            0,
+            0.5,
+            0.76
+          ],
+          "room": "office"
         },
         {
           "at": 30,
@@ -2268,7 +3150,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-test-identity-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-test-identity-b0-v1.mp3",
+                "durationSeconds": 3.631,
+                "provider": "Fish Audio",
+                "characterId": "codex",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -2276,7 +3166,14 @@ export const agenticComic: ComicStory = retime({
               "kind": "keys",
               "gain": 0.5
             }
-          ]
+          ],
+          "ar": [
+            0.74,
+            0,
+            0.26,
+            0.3
+          ],
+          "room": "office"
         },
         {
           "at": 36.5,
@@ -2301,9 +3198,24 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-owner-field-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-owner-field-b0-v1.mp3",
+                "durationSeconds": 4.624,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
-          ]
+          ],
+          "ar": [
+            0.74,
+            0.3,
+            0.26,
+            0.24
+          ],
+          "room": "office"
         },
         {
           "at": 42.5,
@@ -2328,14 +3240,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-closed-request-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-closed-request-b0-v1.mp3",
+                "durationSeconds": 3.03,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "paper"
             }
-          ]
+          ],
+          "ar": [
+            0.74,
+            0.54,
+            0.26,
+            0.22
+          ],
+          "room": "office"
         },
         {
           "at": 49,
@@ -2356,7 +3283,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Keys and owner,\nwritten down.\nThird floor lit.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-floor-three-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-floor-three-b0-v1.mp3",
+                "durationSeconds": 3.241,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -2364,7 +3299,14 @@ export const agenticComic: ComicStory = retime({
               "kind": "sting",
               "gain": 0.5
             }
-          ]
+          ],
+          "ar": [
+            0.24,
+            0.76,
+            0.3,
+            0.24
+          ],
+          "room": "office"
         },
         {
           "at": 55.5,
@@ -2389,7 +3331,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-replay-plan-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-replay-plan-b0-v1.mp3",
+                "durationSeconds": 2.9,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             },
             {
               "at": 57.5,
@@ -2403,18 +3353,39 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.52,
               "y": 0.08,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-replay-plan-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-replay-plan-b1-v1.mp3",
+                "durationSeconds": 1.358,
+                "provider": "Fish Audio",
+                "characterId": "matt",
+                "gain": 0.85
+              }
             }
-          ]
+          ],
+          "ar": [
+            0.54,
+            0.76,
+            0.46,
+            0.24
+          ],
+          "room": "office"
         }
-      ]
+      ],
+      "art": "/comic/agentic/build-20261216/keys",
+      "artFormats": [
+        "avif",
+        "webp"
+      ],
+      "artCropInsetPct": 0
     },
     {
       "id": "replay",
       "b": 472,
       "l": 56,
       "title": "Eight: same minute.",
-      "score": 0.3,
+      "score": 0.8,
       "room": "servers",
       "villains": [
         "rogue"
@@ -2508,7 +3479,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Keon Tower, basement two,\nthe server room.\nSunday, 2:05 a.m.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-b2-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-b2-b0-v1.mp3",
+                "durationSeconds": 6.4,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 3,
@@ -2522,7 +3501,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.18,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-b2-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-b2-b1-v1.mp3",
+                "durationSeconds": 3.396,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -2530,7 +3517,13 @@ export const agenticComic: ComicStory = retime({
               "kind": "door"
             }
           ],
-          "room": "servers"
+          "room": "servers",
+          "ar": [
+            0,
+            0,
+            0.38,
+            0.3
+          ]
         },
         {
           "at": 13,
@@ -2551,14 +3544,29 @@ export const agenticComic: ComicStory = retime({
               "text": "2:07 a.m. Friday's\ncleanup job,\nreplayed.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-clock-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-clock-b0-v1.mp3",
+                "durationSeconds": 3.372,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "alarm"
             }
-          ]
+          ],
+          "ar": [
+            0.38,
+            0,
+            0.24,
+            0.3
+          ],
+          "room": "servers"
         },
         {
           "at": 18.5,
@@ -2583,14 +3591,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-job-line-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-job-line-b0-v1.mp3",
+                "durationSeconds": 4.117,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "keys"
             }
-          ]
+          ],
+          "ar": [
+            0.62,
+            0,
+            0.38,
+            0.3
+          ],
+          "room": "servers"
         },
         {
           "at": 24,
@@ -2615,7 +3638,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-reach-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-reach-b0-v1.mp3",
+                "durationSeconds": 3.605,
+                "provider": "Fish Audio",
+                "characterId": "rogue",
+                "gain": 0.85
+              }
             },
             {
               "at": 26,
@@ -2629,14 +3660,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.52,
               "y": 0.08,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-reach-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-reach-b1-v1.mp3",
+                "durationSeconds": 2.769,
+                "provider": "Fish Audio",
+                "characterId": "codex",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "impact"
             }
-          ]
+          ],
+          "ar": [
+            0,
+            0.3,
+            0.62,
+            0.7
+          ],
+          "room": "servers"
         },
         {
           "at": 33,
@@ -2661,14 +3707,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-denied-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-denied-b0-v1.mp3",
+                "durationSeconds": 2.576,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "buzz"
             }
-          ]
+          ],
+          "ar": [
+            0.62,
+            0.3,
+            0.38,
+            0.24
+          ],
+          "room": "servers"
         },
         {
           "at": 37.5,
@@ -2693,7 +3754,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-sam-asks-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-sam-asks-b0-v1.mp3",
+                "durationSeconds": 0.81,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             },
             {
               "at": 39.5,
@@ -2707,9 +3776,24 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.52,
               "y": 0.08,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-sam-asks-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-sam-asks-b1-v1.mp3",
+                "durationSeconds": 2.664,
+                "provider": "Fish Audio",
+                "characterId": "codex",
+                "gain": 0.85
+              }
             }
-          ]
+          ],
+          "ar": [
+            0.62,
+            0.54,
+            0.38,
+            0.22
+          ],
+          "room": "servers"
         },
         {
           "at": 45.5,
@@ -2730,7 +3814,15 @@ export const agenticComic: ComicStory = retime({
               "text": "The refusal, logged.\nFourth floor lit.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-ember-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-ember-b0-v1.mp3",
+                "durationSeconds": 2.818,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -2738,16 +3830,29 @@ export const agenticComic: ComicStory = retime({
               "kind": "whoosh",
               "gain": 0.3
             }
-          ]
+          ],
+          "ar": [
+            0.62,
+            0.76,
+            0.38,
+            0.24
+          ],
+          "room": "servers"
         }
-      ]
+      ],
+      "art": "/comic/agentic/build-20261216/replay",
+      "artFormats": [
+        "avif",
+        "webp"
+      ],
+      "artCropInsetPct": 0
     },
     {
       "id": "count",
       "b": 528,
       "l": 64,
       "title": "Nine: twenty-nine.",
-      "score": 0.25,
+      "score": 0.7,
       "room": "office",
       "phonePages": [
         [
@@ -2847,7 +3952,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Floor 19.\nSunday, 10:40 p.m.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-qc-wall-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-qc-wall-b0-v1.mp3",
+                "durationSeconds": 3.815,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 3,
@@ -2861,7 +3974,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.18,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-qc-wall-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-qc-wall-b1-v1.mp3",
+                "durationSeconds": 3.448,
+                "provider": "Fish Audio",
+                "characterId": "claude",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -2869,7 +3990,13 @@ export const agenticComic: ComicStory = retime({
               "kind": "keys"
             }
           ],
-          "room": "office"
+          "room": "office",
+          "ar": [
+            0,
+            0,
+            0.58,
+            0.26
+          ]
         },
         {
           "at": 12,
@@ -2894,14 +4021,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-qc-form-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-qc-form-b0-v1.mp3",
+                "durationSeconds": 7.237,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "click"
             }
-          ]
+          ],
+          "ar": [
+            0.58,
+            0,
+            0.42,
+            0.26
+          ],
+          "room": "office"
         },
         {
           "at": 19.5,
@@ -2926,7 +4068,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-qc-printed-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-qc-printed-b0-v1.mp3",
+                "durationSeconds": 2.978,
+                "provider": "Fish Audio",
+                "characterId": "codex",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -2934,7 +4084,14 @@ export const agenticComic: ComicStory = retime({
               "kind": "buzz",
               "gain": 0.4
             }
-          ]
+          ],
+          "ar": [
+            0,
+            0.26,
+            0.22,
+            0.33
+          ],
+          "room": "office"
         },
         {
           "at": 25.5,
@@ -2959,9 +4116,24 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-qc-sutter-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-qc-sutter-b0-v1.mp3",
+                "durationSeconds": 2.952,
+                "provider": "Fish Audio",
+                "characterId": "claude",
+                "gain": 0.85
+              }
             }
-          ]
+          ],
+          "ar": [
+            0,
+            0.59,
+            0.22,
+            0.41
+          ],
+          "room": "office"
         },
         {
           "at": 30.5,
@@ -2982,7 +4154,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Twenty-nine pass\nall four checks.\nEleven held.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-crew-board-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-crew-board-b0-v1.mp3",
+                "durationSeconds": 3.419,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             },
             {
               "at": 32.5,
@@ -2996,14 +4176,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.18,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-crew-board-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-crew-board-b1-v1.mp3",
+                "durationSeconds": 1.858,
+                "provider": "ElevenLabs",
+                "characterId": "joan",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "paper"
             }
-          ]
+          ],
+          "ar": [
+            0.22,
+            0.26,
+            0.56,
+            0.74
+          ],
+          "room": "office"
         },
         {
           "at": 41,
@@ -3028,7 +4223,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-sign-off-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-sign-off-b0-v1.mp3",
+                "durationSeconds": 2.377,
+                "provider": "Fish Audio",
+                "characterId": "codex",
+                "gain": 0.85
+              }
             },
             {
               "at": 43,
@@ -3042,9 +4245,24 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.52,
               "y": 0.08,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-sign-off-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-sign-off-b1-v1.mp3",
+                "durationSeconds": 1.541,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
-          ]
+          ],
+          "ar": [
+            0.78,
+            0.26,
+            0.22,
+            0.3
+          ],
+          "room": "office"
         },
         {
           "at": 49,
@@ -3069,14 +4287,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-write-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-write-b0-v1.mp3",
+                "durationSeconds": 3.973,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "click"
             }
-          ]
+          ],
+          "ar": [
+            0.78,
+            0.56,
+            0.22,
+            0.2
+          ],
+          "room": "office"
         },
         {
           "at": 54.5,
@@ -3097,23 +4330,44 @@ export const agenticComic: ComicStory = retime({
               "text": "Every checked record,\nkept. The tower\nfills.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-floors-lit-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-floors-lit-b0-v1.mp3",
+                "durationSeconds": 3.688,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "sting"
             }
-          ]
+          ],
+          "ar": [
+            0.78,
+            0.76,
+            0.22,
+            0.24
+          ],
+          "room": "office"
         }
-      ]
+      ],
+      "art": "/comic/agentic/build-20261216/count",
+      "artFormats": [
+        "avif",
+        "webp"
+      ],
+      "artCropInsetPct": 0
     },
     {
       "id": "monday",
       "b": 592,
       "l": 52,
       "title": "Ten: 6:00 a.m.",
-      "score": 0.6,
+      "score": 0.85,
       "room": "street",
       "phonePages": [
         [
@@ -3204,7 +4458,15 @@ export const agenticComic: ComicStory = retime({
               "text": "Etobicoke yard.\nMonday, 5:40 a.m.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-dawn-yard-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-dawn-yard-b0-v1.mp3",
+                "durationSeconds": 3.542,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
@@ -3212,7 +4474,13 @@ export const agenticComic: ComicStory = retime({
               "kind": "transit"
             }
           ],
-          "room": "street"
+          "room": "street",
+          "ar": [
+            0,
+            0,
+            0.48,
+            0.32
+          ]
         },
         {
           "at": 6,
@@ -3237,14 +4505,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-sam-signs-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-sam-signs-b0-v1.mp3",
+                "durationSeconds": 2.978,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "paper"
             }
-          ]
+          ],
+          "ar": [
+            0.48,
+            0,
+            0.24,
+            0.32
+          ],
+          "room": "street"
         },
         {
           "at": 12,
@@ -3269,7 +4552,15 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-matt-asks-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-matt-asks-b0-v1.mp3",
+                "durationSeconds": 1.724,
+                "provider": "Fish Audio",
+                "characterId": "matt",
+                "gain": 0.85
+              }
             },
             {
               "at": 14,
@@ -3283,9 +4574,24 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.52,
               "y": 0.08,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-matt-asks-b1-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-matt-asks-b1-v1.mp3",
+                "durationSeconds": 3.03,
+                "provider": "Fish Audio",
+                "characterId": "sam",
+                "gain": 0.85
+              }
             }
-          ]
+          ],
+          "ar": [
+            0.72,
+            0,
+            0.28,
+            0.32
+          ],
+          "room": "street"
         },
         {
           "at": 21,
@@ -3310,14 +4616,29 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-reassess-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-reassess-b0-v1.mp3",
+                "durationSeconds": 2.647,
+                "provider": "ElevenLabs",
+                "characterId": "joan",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "click"
             }
-          ]
+          ],
+          "ar": [
+            0,
+            0.32,
+            0.28,
+            0.36
+          ],
+          "room": "street"
         },
         {
           "at": 27,
@@ -3338,9 +4659,24 @@ export const agenticComic: ComicStory = retime({
               "text": "Eleven stayed down.\nTwo trucks never\nleft the yard.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-empty-bays-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-empty-bays-b0-v1.mp3",
+                "durationSeconds": 3.422,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
-          ]
+          ],
+          "ar": [
+            0,
+            0.68,
+            0.28,
+            0.32
+          ],
+          "room": "street"
         },
         {
           "at": 34,
@@ -3365,9 +4701,24 @@ export const agenticComic: ComicStory = retime({
               ],
               "x": 0.06,
               "y": 0.03,
-              "w": 0.36
+              "w": 0.36,
+              "speech": {
+                "id": "agentic-next-batch-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-next-batch-b0-v1.mp3",
+                "durationSeconds": 2.769,
+                "provider": "Fish Audio",
+                "characterId": "claude",
+                "gain": 0.85
+              }
             }
-          ]
+          ],
+          "ar": [
+            0.28,
+            0.32,
+            0.16,
+            0.68
+          ],
+          "room": "street"
         },
         {
           "at": 40,
@@ -3388,23 +4739,44 @@ export const agenticComic: ComicStory = retime({
               "text": "6:00 a.m. Twenty-nine\nclimbed. Each one\nchecked and signed.",
               "x": 0.02,
               "y": 0.03,
-              "w": 0.42
+              "w": 0.42,
+              "speech": {
+                "id": "agentic-trucks-roll-b0-20261216",
+                "src": "/comic/speech/agentic-20261216/agentic-trucks-roll-b0-v1.mp3",
+                "durationSeconds": 4.413,
+                "provider": "Fish Audio",
+                "characterId": "second-brain",
+                "gain": 0.85
+              }
             }
           ],
           "sfx": [
             {
               "kind": "transit"
             }
-          ]
+          ],
+          "ar": [
+            0.44,
+            0.32,
+            0.56,
+            0.68
+          ],
+          "room": "street"
         }
-      ]
+      ],
+      "art": "/comic/agentic/build-20261216/monday",
+      "artFormats": [
+        "avif",
+        "webp"
+      ],
+      "artCropInsetPct": 0
     }
   ],
   "next": {
     "sound": {
-      "score": 0,
-      "room": "none",
-      "fadeBeats": 1.5
+      "score": 0.85,
+      "room": "street",
+      "fadeBeats": 8
     },
     "b": 644,
     "heading": "Nine floors up, the following month.",
